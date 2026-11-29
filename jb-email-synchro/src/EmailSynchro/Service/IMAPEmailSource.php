@@ -2,16 +2,17 @@
 
 namespace Combodo\iTop\Extension\EmailSynchro\Service;
 
-use JeffreyBostoenExtensions\MailToTicket\Helper;
 use JeffreyBostoenExtensions\MailToTicket\ProcessingHelper;
 
 use DirectoryTree\ImapEngine\Enums\ImapFetchIdentifier;
+use DirectoryTree\ImapEngine\Enums\ImapSortKey;
 use DirectoryTree\ImapEngine\FolderInterface;
 use DirectoryTree\ImapEngine\Mailbox;
 use DirectoryTree\ImapEngine\MailboxInterface;
 use DirectoryTree\ImapEngine\Message;
 use EmailSource;
 use Exception;
+use Generator;
 use Throwable;
 use JeffreyBostoenExtensions\MailToTicket\MessageHandler;
 use MailInboxBase;
@@ -63,6 +64,12 @@ class IMAPEmailSource extends EmailSource {
 	/** @var bool $bMessagesDeleted Whether messages were deleted. */
 	private $bMessagesDeleted = false;
 
+	/** @var int $iUnreadableCount Number of messages that exist on the server, but could not be turned into a message handler while listing. */
+	private int $iUnreadableCount = 0;
+
+	/** @var string[]|null $aCapabilities Capabilities advertised by the server (upper case); null until requested. */
+	private ?array $aCapabilities = null;
+
 	/** @var MailInboxBase The mailbox DBObject, kept for UIDVALIDITY tracking (see CheckUidValidity()). */
 	private MailInboxBase $oMailboxObject;
 
@@ -109,10 +116,54 @@ class IMAPEmailSource extends EmailSource {
 		$this->oMailbox = new Mailbox($aOptions);
 		$this->oMailbox->connect();
 
+		$this->TraceCapabilities();
+
 		$this->CheckUidValidity();
 
 		// Calls parent with original arguments
 		parent::__construct();
+	}
+
+	/**
+	 * Writes the capabilities advertised by the IMAP server (after authenticating) to the trace.
+	 * Features such as SORT, MOVE and UIDPLUS are optional, so this shows what a specific server supports.
+	 *
+	 * @return void
+	 */
+	private function TraceCapabilities() : void {
+
+		try {
+			$aCapabilities = $this->oMailbox->capabilities();
+			ProcessingHelper::TraceChannel(static::LOG_CHANNEL, 'IMAPEmailSource - Capabilities of %1$s: %2$s', $this->sServer, implode(' ', $aCapabilities));
+		}
+		catch(Throwable $e) {
+			// - Informational only; a server that does not answer the request must not block the processing.
+			ProcessingHelper::TraceChannel(static::LOG_CHANNEL, 'IMAPEmailSource - Unable to retrieve the capabilities of %1$s: %2$s', $this->sServer, $e->getMessage());
+		}
+
+	}
+
+	/**
+	 * Returns whether the IMAP server advertises the given capability (e.g. SORT, MOVE, UIDPLUS).
+	 *
+	 * @param string $sCapability Name of the capability (case-insensitive).
+	 *
+	 * @return bool
+	 */
+	public function HasCapability(string $sCapability) : bool {
+
+		if($this->aCapabilities === null) {
+			try {
+				$this->aCapabilities = array_map('strtoupper', $this->oMailbox->capabilities());
+			}
+			catch(Throwable $e) {
+				// - Without a known list of capabilities, optional features are considered unavailable.
+				return false;
+			}
+		}
+
+		return in_array(strtoupper($sCapability), $this->aCapabilities, true);
+
 	}
 
 	/**
@@ -202,15 +253,27 @@ class IMAPEmailSource extends EmailSource {
 		ProcessingHelper::TraceChannel(static::LOG_CHANNEL, __METHOD__." for $this->sServer");
 		try {
 
+			// - The headers were already fetched with the listing; only the body is fetched now.
+			//   Headers are fetched again only if they are not available.
+			$sHead = $oMsgHandler->GetMessageObject()?->head() ?? '';
+
+			$oQuery = $this->GetFolder()->messages()->withBody();
+			if($sHead === '') {
+				$oQuery->withHeaders();
+			}
+			else {
+				$oQuery->withoutHeaders();
+			}
+
 			/** @var Message $oMessage */
-			$oMessage = $this->GetFolder()
-				->messages()
-				->withHeaders()
-				->withBody()
-				->findOrFail($oMsgHandler->GetUid(), ImapFetchIdentifier::Uid);
+			$oMessage = $oQuery->findOrFail($oMsgHandler->GetUid(), ImapFetchIdentifier::Uid);
 
 			if(!$oMessage) {
 				return null;
+			}
+
+			if($sHead === '') {
+				$sHead = $oMessage->head();
 			}
 
 		} catch(Throwable $e) {
@@ -222,7 +285,7 @@ class IMAPEmailSource extends EmailSource {
 
 			return null;
 		}
-		$oNewMail = new MessageFromMailbox($oMsgHandler->GetInternalIdentifier(), $oMessage->head(), $oMessage->body());
+		$oNewMail = new MessageFromMailbox($oMsgHandler->GetInternalIdentifier(), $sHead, $oMessage->body());
 
 		return $oNewMail;
 	}
@@ -330,6 +393,135 @@ class IMAPEmailSource extends EmailSource {
 	}
 
 	/**
+	 * Returns the UIDs of all messages in the folder, from oldest to newest.
+	 * The server sorts by date if it supports SORT; otherwise the order is by UID (arrival order).
+	 * No message data is fetched.
+	 *
+	 * @return int[]
+	 */
+	private function GetSortedUids() : array {
+
+		if($this->HasCapability('SORT')) {
+			try {
+				return $this->GetFolder()->messages()->sortBy(ImapSortKey::Date)->uids()->all();
+			}
+			catch(Throwable $e) {
+				ProcessingHelper::TraceChannel(static::LOG_CHANNEL, static::LOG_DEBUG_CLASS." Server-side sorting failed for $this->sServer, falling back to UID order: ".$e->getMessage());
+			}
+		}
+
+		return $this->GetFolder()->messages()->oldest()->uids()->all();
+
+	}
+
+	/**
+	 * Creates the message handlers for the given UIDs; the headers are fetched in one request.
+	 * UIDs of messages which can not be read (e.g. removed in the meantime) are left out.
+	 *
+	 * @param int[] $aUids UIDs, in the desired order.
+	 * @param int $iFirstIndex Original index (in the sorted listing) of the first UID.
+	 *
+	 * @return MessageHandler[] Message handlers with their original index as key.
+	 */
+	private function GetHandlersByUids(array $aUids, int $iFirstIndex) : array {
+
+		if($aUids === []) {
+			return [];
+		}
+
+		// - The result is in UID order; the requested order is restored below.
+		$aLoaded = [];
+		/** @var Message $oMessage */
+		foreach($this->GetFolder()->messages()->withHeaders()->uid($aUids)->get() as $oMessage) {
+			$aLoaded[$oMessage->uid()] = $oMessage;
+		}
+
+		$aHandlers = [];
+		foreach(array_values($aUids) as $iPosition => $iUid) {
+
+			if(!isset($aLoaded[$iUid])) {
+				continue;
+			}
+
+			try {
+				$aHandlers[$iFirstIndex + $iPosition] = MessageHandler::FromMessage($aLoaded[$iUid], $this, $iFirstIndex + $iPosition);
+			}
+			catch(Throwable $e) {
+				$this->iUnreadableCount++;
+				ProcessingHelper::TraceChannel(static::LOG_CHANNEL, static::LOG_DEBUG_CLASS." Unable to read message with UID $iUid for $this->sServer: ".$e->getMessage());
+			}
+
+		}
+
+		return $aHandlers;
+
+	}
+
+	/**
+	 * @inheritDoc
+	 */
+	public function HasUnreadableMessages() : bool {
+		return $this->iUnreadableCount > 0;
+	}
+
+	/**
+	 * @inheritDoc
+	 */
+	public function IterateListing(int $iBatchSize) : Generator {
+
+		$iBatchSize = max(1, $iBatchSize);
+
+		// - First only the UIDs, oldest first: no message data is fetched yet.
+		$aUids = $this->GetSortedUids();
+		ProcessingHelper::TraceChannel(static::LOG_CHANNEL, static::LOG_DEBUG_CLASS." ".count($aUids)." message(s) listed for $this->sServer");
+
+		// - Then the headers, one batch at a time and only when the batch is needed.
+		foreach(array_chunk($aUids, $iBatchSize) as $iBatch => $aBatchUids) {
+
+			$aBatch = $this->GetHandlersByUids($aBatchUids, $iBatch * $iBatchSize);
+
+			if($aBatch !== []) {
+				yield $aBatch;
+			}
+
+		}
+
+	}
+
+	/**
+	 * @inheritDoc
+	 */
+	public function GetListingPage(int $iStart, int $iCount) : array {
+
+		$aUids = $this->GetSortedUids();
+		$aPageUids = array_slice($aUids, $iStart, $iCount);
+		$aMessages = array_values($this->GetHandlersByUids($aPageUids, $iStart));
+
+		return [
+			'total' => count($aUids),
+			'messages' => $aMessages,
+			'unreadable' => count($aPageUids) - count($aMessages),
+		];
+
+	}
+
+	/**
+	 * @inheritDoc
+	 */
+	public function GetMessageSummary(MessageHandler $oMsgHandler) : ?array {
+
+		$oMessage = $oMsgHandler->GetMessageObject();
+
+		if(!$oMessage) {
+			return null;
+		}
+
+		// - The headers were fetched with the listing; no body is needed.
+		return (new MessageFromMailbox($oMsgHandler->GetInternalIdentifier(), $oMessage->head(), ''))->GetSummary();
+
+	}
+
+	/**
 	 * @inheritDoc
 	 */
 	public function GetFolder() : ?FolderInterface {
@@ -363,10 +555,21 @@ class IMAPEmailSource extends EmailSource {
 				return false;
 			}
 
-			// Use copy+delete instead of move as GMail won't expunge automatically and break our way of iterating over messages indexes
-			$oMessage->copy($sTargetFolder);
-			$oMessage->delete();
-			$this->bMessagesDeleted = true;
+			if($this->HasCapability('MOVE')) {
+
+				// - A single, atomic command: the message is gone from this folder right away (no deleted flag, no expunge needed).
+				$oMessage->move($sTargetFolder);
+
+			}
+			else {
+
+				// - Without MOVE: copy, flag as deleted and expunge when disconnecting.
+				//   Messages are identified by their UID, so the expunge that follows later does not affect the ones that are still to be processed.
+				$oMessage->copy($sTargetFolder);
+				$oMessage->delete();
+				$this->bMessagesDeleted = true;
+
+			}
 
 		} catch(Throwable $e) {
 			ProcessingHelper::ErrorChannel(static::LOG_CHANNEL, __METHOD__." for $this->sServer throws an exception", [
@@ -480,43 +683,6 @@ class IMAPEmailSource extends EmailSource {
 
 		return $this->oMailbox;
 		
-	}
-
-
-	/**
-	 * Returns a Message (DirectoryTree\ImapEngine\Message) object based on the given message data.
-	 *
-	 * @param array $aMessage Message data
-	 * @return Message|null
-	 */
-	private function GetMessageFromData(array $aMessage) : ?Message {
-
-		if(Helper::UseMessageIdAsUid()) {
-
-			// - Current version of this extension 
-			//   will use the current uid (= the one that is currently returned from the mail server through the GetListing() method.).
-
-				$iIndex = $aMessage['uid'];
-				$identifier = ImapFetchIdentifier::Uid;
-
-
-				// Note: This might also work, but if a copy of the same message (same Message-ID) is present, it gets more tricky to process.
-				// $message = $inbox->messages()->whereHeader('Message-ID', '<unique-id@example.com>')->first();
-
-		} else {
-
-			$iIndex = $aMessage['original_number_in_listing'] + 1;
-			$identifier = ImapFetchIdentifier::MessageNumber;
-
-		}
-
-		/** @var Message $oMessage */
-		$oMessage = $this->GetFolder()
-			->messages()
-			->find($iIndex, $identifier);
-
-		return $oMessage;
-
 	}
 
 
