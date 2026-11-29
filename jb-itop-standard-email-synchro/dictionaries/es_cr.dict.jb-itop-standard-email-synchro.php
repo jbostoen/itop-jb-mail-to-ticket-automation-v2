@@ -59,6 +59,8 @@ Dict::Add('ES CR', 'Spanish', 'Español, Castellano', array(
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Código del atributo de la clase destino que debe recibir la descripción inicial del ticket. Por defecto: "description" si se deja vacío.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Atributo del diario (case log)',
 	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Código del atributo de la clase destino (diario) que debe recibir las nuevas entradas al crear y/o actualizar el ticket. Por defecto: "public_log" si se deja vacío o no es válido.',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Agregar entrada al registro del caso al crear',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Indica si también se debe agregar una entrada inicial al registro del caso (véase «Atributo del registro del caso») al crear el ticket, además de la descripción.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Valores por defecto para el nuevo ticket',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Título por defecto (si el asunto está vacío)',

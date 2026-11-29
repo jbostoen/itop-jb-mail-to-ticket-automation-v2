@@ -59,6 +59,8 @@ Dict::Add('CS CZ', 'Czech', 'Čeština', array(
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Kód atributu cílové třídy, který má obdržet počáteční popis tiketu. Výchozí hodnota: "description", pokud je ponecháno prázdné.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Atribut deníku (case log)',
 	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Kód atributu cílové třídy (deník), který má obdržet nové položky při vytvoření a/nebo aktualizaci tiketu. Výchozí hodnota: "public_log", pokud je ponecháno prázdné nebo neplatné.',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Přidat záznam do protokolu případu při vytvoření',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Určuje, zda se při vytvoření tiketu má kromě popisu přidat také počáteční záznam do protokolu případu (viz „Atribut protokolu případu“).',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Výchozí hodnoty pro nový tiket',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Výchozí název (pokud je předmět prázdný)',

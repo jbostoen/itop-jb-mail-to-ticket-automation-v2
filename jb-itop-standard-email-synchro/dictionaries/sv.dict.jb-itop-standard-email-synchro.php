@@ -59,6 +59,8 @@ Dict::Add('SV SV', 'Swedish', 'Svenska', array(
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Attributkoden för målklassen som ska ta emot ärendets ursprungliga beskrivning. Standard: "description" om tomt.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Ärendeloggens attribut',
 	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributkoden för målklassen (ärendelogg) som ska ta emot nya poster när ärendet skapas och/eller uppdateras. Standard: "public_log" om tomt eller ogiltigt.',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Lägg till ärendeloggpost vid skapande',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Om en första post i ärendeloggen (se "Ärendeloggattribut") också ska läggas till när ärendet skapas, utöver beskrivningen.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Standardvärden för nytt ärende',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Standardtitel (om ämnet är tomt)',

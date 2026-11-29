@@ -59,6 +59,8 @@ Dict::Add('DA DA', 'Danish', 'Dansk', array(
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Attributkoden for målklassen, der skal modtage sagens oprindelige beskrivelse. Standard: "description", hvis tomt.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Sagsloggens attribut',
 	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributkoden for målklassen (sagslog), der skal modtage nye posteringer, når sagen oprettes og/eller opdateres. Standard: "public_log", hvis tomt eller ugyldigt.',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Tilføj sagslogindgang ved oprettelse',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Om der også skal tilføjes en indledende indgang i sagsloggen (se "Sagslogattribut"), når sagen oprettes, ud over beskrivelsen.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Standardværdier for ny sag',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Standardtitel (hvis emnet er tomt)',

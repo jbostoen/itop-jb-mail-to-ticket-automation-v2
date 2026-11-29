@@ -59,6 +59,8 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Attributcode der Zielklasse, der die anfängliche Ticketbeschreibung erhalten soll. Standard: "description", wenn leer gelassen.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Attribut des Journals (Case Log)',
 	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributcode der Zielklasse (Journal), der neue Einträge erhalten soll, wenn das Ticket erstellt und/oder aktualisiert wird. Standard: "public_log", wenn leer oder ungültig.',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Fallprotokolleintrag beim Erstellen hinzufügen',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Gibt an, ob beim Erstellen des Tickets zusätzlich zur Beschreibung auch ein erster Fallprotokolleintrag (siehe „Fallprotokoll-Attribut“) hinzugefügt werden soll.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Standardwerte für neues Ticket',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Standardtitel (wenn Betreff leer ist)',

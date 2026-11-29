@@ -59,6 +59,8 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Attribuutcode van de doelklasse die de initiële ticketomschrijving moet ontvangen. Standaard: "description" indien leeg.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Attribuut van het logboek (case log)',
 	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attribuutcode van de doelklasse (logboek) die nieuwe vermeldingen moet ontvangen bij het aanmaken en/of bijwerken van het ticket. Standaard: "public_log" indien leeg of ongeldig.',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Logboekvermelding toevoegen bij aanmaken',
+	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Of bij het aanmaken van het ticket naast de beschrijving ook een eerste logboekvermelding (zie "Logboekattribuut") moet worden toegevoegd.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Standaardwaarden voor nieuw ticket',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Standaardtitel (indien onderwerp leeg is)',
