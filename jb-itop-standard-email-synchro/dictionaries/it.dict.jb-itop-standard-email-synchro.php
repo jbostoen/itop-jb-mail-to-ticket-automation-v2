@@ -141,6 +141,14 @@ Dict::Add('IT IT', 'Italian', 'Italiano', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Contrassegnare come indesiderata / Mantenere l\'e-mail temporaneamente',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Dimensione max. (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Dimensione massima dell\'e-mail e dei suoi allegati. Le e-mail più grandi non verranno elaborate. Impostare su 0 per disattivare.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Comportamento in caso di violazione',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Eliminare il messaggio dalla casella di posta',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Non fare nulla',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Alternativa: ignora gli allegati di grandi dimensioni',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inattivo',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Contrassegnare come indesiderata / Mantenere l\'e-mail temporaneamente',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Dimensione max. di un allegato (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Dimensione massima di ogni singolo allegato. Gli allegati più grandi vengono gestiti in base al comportamento. Impostare a 0 per disattivare.',
 
 	// Politica: allegato - tipo MIME vietato
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Comportamento in caso di violazione',
@@ -278,6 +286,8 @@ Dict::Add('IT IT', 'Italian', 'Italiano', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Diffida dei mittenti in base ai risultati SPF, DKIM e DMARC segnalati dal server di posta ricevente. Funziona solo se tale server aggiunge un\'intestazione Authentication-Results.',
 	'MailInbox:PolicyMailSize' => 'Dimensione dell\'e-mail',
 	'MailInbox:PolicyMailSize+' => 'Gestisce le e-mail (allegati inclusi) più grandi della dimensione massima.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Allegato - Dimensione massima',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Gestisce le e-mail con un allegato più grande della dimensione massima.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Allegato - Tipo MIME vietato',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Gestisce le e-mail con un allegato di un tipo MIME vietato, in base al tipo dichiarato e al contenuto rilevato.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Allegato - Tipo MIME ignorato',

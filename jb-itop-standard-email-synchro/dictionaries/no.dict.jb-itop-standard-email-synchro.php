@@ -142,6 +142,14 @@ Dict::Add('NO NO', 'Norwegian', 'Norsk', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Merk som uønsket / Behold e-posten midlertidig',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Maks. størrelse (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Maksimal størrelse på e-posten og vedleggene. Større e-poster blir ikke behandlet. Sett til 0 for å deaktivere.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Oppførsel ved brudd',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Slett meldingen fra postboksen',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Ikke gjør noe',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Reserveløsning: ignorer store vedlegg',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inaktiv',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Merk som uønsket / Behold e-posten midlertidig',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Maks. størrelse på et vedlegg (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Maksimal størrelse på hvert enkelt vedlegg. Større vedlegg håndteres i henhold til atferden. Sett til 0 for å deaktivere.',
 	
 	// Policy: attachment - forbidden MIME type
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Oppførsel ved brudd',
@@ -279,6 +287,8 @@ Dict::Add('NO NO', 'Norwegian', 'Norsk', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Mistror avsendere basert på SPF-, DKIM- og DMARC-resultatene som rapporteres av den mottakende e-postserveren. Fungerer kun hvis serveren legger til et Authentication-Results-hode.',
 	'MailInbox:PolicyMailSize' => 'E-poststørrelse',
 	'MailInbox:PolicyMailSize+' => 'Håndterer e-poster (inkludert vedlegg) som er større enn maksimal størrelse.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Vedlegg - Maksimal størrelse',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Håndterer e-poster med et vedlegg som er større enn den maksimale størrelsen.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Vedlegg - forbudt MIME-type',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Håndterer e-poster med et vedlegg av en forbudt MIME-type, basert på både den oppgitte typen og det oppdagede innholdet.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Vedlegg - ignorert MIME-type',

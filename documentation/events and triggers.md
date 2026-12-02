@@ -91,6 +91,7 @@ Policies that are **Inactive** do not run, so they fire nothing.
 | Code | Fires when |
 |------|------------|
 | `policy_attachment_forbidden_mimetype_violation` | An attachment has a forbidden type. |
+| `policy_attachment_max_size_violation` | An attachment is too large. |
 | `policy_mail_size_too_big_violation` | The message is too big. |
 | `policy_no_subject_violation` | The message has no subject. |
 | `policy_other_email_caller_than_ticket_caller_violation` | The sender is not the caller of the ticket. |

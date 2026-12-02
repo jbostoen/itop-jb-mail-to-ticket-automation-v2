@@ -224,6 +224,18 @@ If it's a common use case, make a pull request to include it.
   * Mark as undesired
 * **Max size (MB)** - The default limit is 10 MB.
  
+### Attachment - Maximum size
+
+* Use case: Individual attachments that are too large, while the rest of the e-mail is fine.
+  Unlike the e-mail size, this considers each attachment on its own.
+* **Policy violation behavior**
+  * Delete
+  * Do nothing
+  * Inactive
+  * Fallback: ignore large attachments (the message is processed without the offending attachments)
+  * Mark as undesired
+* **Max size (MB)** - The default limit is 100 MB. Set to 0 to disable.
+
 ### Attachment - Forbidden mime types
 
 * Use case: You might not want .exe attachments

@@ -12,6 +12,7 @@ The namespace of all steps is `JeffreyBostoenExtensions\MailToTicket\Steps`.
 | 0 | `NonDeliveryReport` | Ignores delivery failure messages and can mark a person as inactive. |
 | 9 | `MatchByInReplyToOrReferences` | Finds a related ticket based on the In-Reply-To or References headers. |
 | 10 | `AttachmentForbiddenMimeType` | Enforces rules on attachment types. |
+| 10 | `AttachmentMaxSize` | Prevents messages with an attachment that is too large from being processed, or removes that attachment. |
 | 10 | `AutoReply` | Handles auto-reply e-mails. |
 | 10 | `LimitMailSize` | Prevents large e-mails from being processed. |
 | 10 | `NoSubject` | Enforces non-empty subjects. |

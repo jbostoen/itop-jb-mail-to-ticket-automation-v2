@@ -112,6 +112,8 @@ Dict::Add('SK SK', 'Slovak', 'Slovenčina', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Správa obsahuje prílohu zakázaného typu.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Správa je príliš veľká',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Správa presahuje maximálnu veľkosť.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Príloha je príliš veľká',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Príloha prekračuje maximálnu veľkosť.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Bez predmetu',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Správa nemá predmet.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Iný odosielateľ než žiadateľ tiketu',

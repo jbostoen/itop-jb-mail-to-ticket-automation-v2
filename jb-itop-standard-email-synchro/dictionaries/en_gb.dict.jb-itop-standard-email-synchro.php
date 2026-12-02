@@ -142,6 +142,14 @@ Dict::Add('EN GB', 'British English', 'British English', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Mark as Undesired / Temporarily keep the e-mail',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Max size (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Maximum size of e-mail and its attachments. Larger e-mails will not be processed. Set to 0 to disable.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Behaviour on violation',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Delete the message from the mailbox',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Do nothing',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Fallback: ignore large attachments',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inactive',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Mark as Undesired / Temporarily keep the e-mail',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Max attachment size (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Maximum size of each individual attachment. Larger attachments are handled according to the behavior. Set to 0 to disable.',
 	
 	// Policy: attachment - forbidden MIME type
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Behaviour on violation',
@@ -279,6 +287,8 @@ Dict::Add('EN GB', 'British English', 'British English', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Distrusts senders based on the SPF, DKIM and DMARC results reported by the receiving mail server. Only works if that server adds an Authentication-Results header.',
 	'MailInbox:PolicyMailSize' => 'Mail Size',
 	'MailInbox:PolicyMailSize+' => 'Handles e-mails (including attachments) that are larger than the maximum size.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Attachment - Maximum size',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Handles e-mails with an attachment that is larger than the maximum size.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Attachment - Forbidden MIME type',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Handles e-mails with an attachment of a forbidden MIME type, based on both the declared type and the detected content.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Attachment - Ignored MIME type',

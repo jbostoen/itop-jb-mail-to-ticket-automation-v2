@@ -43,6 +43,7 @@ SetupWebPage::AddModule(
 			'src/JeffreyBostoenExtensions/MailToTicket/Steps/Core/EntryProcessor/DefaultText.php',
 			// Extra.
 			'src/JeffreyBostoenExtensions/MailToTicket/Steps/AttachmentForbiddenMimeType.php',
+			'src/JeffreyBostoenExtensions/MailToTicket/Steps/AttachmentMaxSize.php',
 			'src/JeffreyBostoenExtensions/MailToTicket/Steps/AutoReply.php',
 			'src/JeffreyBostoenExtensions/MailToTicket/Steps/LimitMailSize.php',
 			'src/JeffreyBostoenExtensions/MailToTicket/Steps/MatchByInReplyToOrReferences.php',

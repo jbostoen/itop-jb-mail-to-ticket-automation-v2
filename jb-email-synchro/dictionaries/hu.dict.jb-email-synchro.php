@@ -112,6 +112,8 @@ Dict::Add('HU HU', 'Hungarian', 'Magyar', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Egy üzenet tiltott típusú mellékletet tartalmaz.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Az üzenet túl nagy',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Egy üzenet meghaladja a maximális méretet.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'A melléklet túl nagy',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Egy melléklet meghaladja a maximális méretet.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Nincs tárgy',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Egy üzenetnek nincs tárgya.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'A jegy bejelentőjétől eltérő feladó',

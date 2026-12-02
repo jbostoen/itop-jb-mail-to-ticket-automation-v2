@@ -289,6 +289,34 @@ application/x-pkcs7-signature]]></default_value>
 					<default_value>25</default_value>
 					<is_null_allowed>false</is_null_allowed>
 				</field>
+				<!-- Attachments that are too large (individually) -->
+				<field id="policy_attachment_max_size_behavior" xsi:type="AttributeEnum">
+					<values>
+						<value id="delete">
+							<code>delete</code>
+						</value>
+						<value id="do_nothing">
+							<code>do_nothing</code>
+						</value>
+						<value id="fallback_ignore_large_attachments">
+							<code>fallback_ignore_large_attachments</code>
+						</value>
+						<value id="mark_as_undesired">
+							<code>mark_as_undesired</code>
+						</value>
+						<value id="inactive">
+							<code>inactive</code>
+						</value>
+					</values>
+					<sql>policy_attachment_max_size_behavior</sql>
+					<default_value>inactive</default_value>
+					<is_null_allowed>false</is_null_allowed>
+				</field>
+				<field id="policy_attachment_max_size_max_size_MB" xsi:type="AttributeInteger">
+					<sql>policy_attachment_max_size_max_size_MB</sql>
+					<default_value>100</default_value>
+					<is_null_allowed>false</is_null_allowed>
+				</field>
 				<!-- Forbidden e-mail attachments -->
 				<field id="policy_attachment_forbidden_mimetype_behavior" xsi:type="AttributeEnum">
 					<values>
@@ -672,6 +700,7 @@ name:Unknown caller]]></default_value>
 								'MailInbox:StepAttachmentCriteria',
 								'MailInbox:PolicySenderAuthentication',
 								'MailInbox:PolicyMailSize',
+								'MailInbox:PolicyAttachmentMaxSize',
 								'MailInbox:PolicyAttachmentForbiddenMimeType',
 								'MailInbox:PolicyAttachmentIgnoredMimeType',
 								'MailInbox:PolicyAutoReply',
@@ -997,7 +1026,19 @@ EOF
 										</item>
 									</items>
 								</item>
-								<!-- Mail (attachments) size too large -->
+								<!-- Individual attachment too large -->
+								<item id="fieldset:MailInbox:PolicyAttachmentMaxSize">
+									<rank>120.5</rank>
+									<items>
+										<item id="policy_attachment_max_size_behavior">
+											<rank>10</rank>
+										</item>
+										<item id="policy_attachment_max_size_max_size_MB">
+											<rank>30</rank>
+										</item>
+									</items>
+								</item>
+								<!-- Forbidden attachment MIME types -->
 								<item id="fieldset:MailInbox:PolicyAttachmentForbiddenMimeType">
 									<rank>121</rank>
 									<items>

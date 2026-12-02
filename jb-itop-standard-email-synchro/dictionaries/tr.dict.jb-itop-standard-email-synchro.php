@@ -142,6 +142,14 @@ Dict::Add('TR TR', 'Turkish', 'Türkçe', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'İstenmeyen olarak işaretle / E-postayı geçici olarak sakla',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Maks. boyut (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'E-postanın ekleriyle birlikte maksimum boyutu. Daha büyük e-postalar işlenmez. Devre dışı bırakmak için 0 olarak ayarlayın.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'İhlal durumunda davranış',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Mesajı posta kutusundan sil',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Hiçbir şey yapma',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Yedek seçenek: büyük ekleri yoksay',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Devre dışı',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'İstenmeyen olarak işaretle / E-postayı geçici olarak sakla',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Bir ekin maks. boyutu (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Her bir ekin azami boyutu. Daha büyük ekler davranışa göre işlenir. Devre dışı bırakmak için 0 yapın.',
 	
 	// Policy: attachment - forbidden MIME type
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'İhlal durumunda davranış',
@@ -279,6 +287,8 @@ Dict::Add('TR TR', 'Turkish', 'Türkçe', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Gönderenlere, alıcı posta sunucusunun bildirdiği SPF, DKIM ve DMARC sonuçlarına göre güvenmez. Yalnızca bu sunucu bir Authentication-Results başlığı eklerse çalışır.',
 	'MailInbox:PolicyMailSize' => 'E-posta boyutu',
 	'MailInbox:PolicyMailSize+' => 'Maksimum boyuttan büyük e-postaları (ekler dahil) yönetir.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Ek - Azami boyut',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Azami boyuttan büyük bir eki olan e-postaları işler.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Ek - yasaklı MIME türü',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Hem bildirilen türe hem de algılanan içeriğe göre yasaklı MIME türünde eki olan e-postaları yönetir.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Ek - yoksayılan MIME türü',

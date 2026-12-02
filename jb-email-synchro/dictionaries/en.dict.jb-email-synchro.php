@@ -162,6 +162,8 @@ Dict::Add('EN US', 'English', 'English', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'A message has an attachment with a forbidden type.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Message too big',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'A message exceeds the maximum size.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Attachment too large',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'An attachment exceeds the maximum size.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'No subject',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'A message has no subject.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Other e-mail caller than ticket caller',

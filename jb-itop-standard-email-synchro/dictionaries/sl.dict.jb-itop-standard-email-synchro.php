@@ -142,6 +142,14 @@ Dict::Add('SL SI', 'Slovenian', 'Slovenščina', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Označi kot nezaželeno / Začasno obdrži e-poštno sporočilo',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Največja velikost (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Največja velikost e-poštnega sporočila s priponkami. Večja sporočila ne bodo obdelana. Nastavite 0 za izklop.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Obnašanje ob kršitvi',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Izbriši sporočilo iz poštnega predala',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Ne naredi ničesar',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Nadomestna možnost: prezri velike priloge',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Neaktivno',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Označi kot nezaželeno / Začasno obdrži e-poštno sporočilo',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Največja velikost priloge (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Največja velikost vsake posamezne priloge. Večje priloge se obravnavajo glede na izbrano obnašanje. Nastavite na 0, da izklopite.',
 	
 	// Policy: attachment - forbidden MIME type
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Obnašanje ob kršitvi',
@@ -279,6 +287,8 @@ Dict::Add('SL SI', 'Slovenian', 'Slovenščina', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Ne zaupa pošiljateljem na podlagi rezultatov SPF, DKIM in DMARC, ki jih sporoči sprejemni poštni strežnik. Deluje samo, če ta strežnik doda glavo Authentication-Results.',
 	'MailInbox:PolicyMailSize' => 'Velikost pošte',
 	'MailInbox:PolicyMailSize+' => 'Obravnava e-poštna sporočila (vključno s priponkami), ki so večja od največje velikosti.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Priloga - največja velikost',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Obravnava e-pošto s prilogo, ki je večja od največje velikosti.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Priponka - prepovedana vrsta MIME',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Obravnava e-poštna sporočila s priponko prepovedane vrste MIME, na podlagi deklarirane vrste in zaznane vsebine.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Priponka - prezrta vrsta MIME',

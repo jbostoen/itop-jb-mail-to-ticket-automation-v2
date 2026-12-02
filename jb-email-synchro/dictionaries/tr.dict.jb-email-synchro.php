@@ -112,6 +112,8 @@ Dict::Add('TR TR', 'Turkish', 'Türkçe', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Bir iletide yasaklı türde bir ek var.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'İleti çok büyük',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Bir ileti en büyük boyutu aşıyor.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Ek çok büyük',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Bir ek azami boyutu aşıyor.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Konu yok',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Bir iletinin konusu yok.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Talep edenden farklı gönderen',

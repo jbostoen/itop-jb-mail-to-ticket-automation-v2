@@ -140,6 +140,14 @@ Dict::Add('FR FR', 'French', 'Français', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Marquer comme indésirable / Garder l\'email temporairement',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Taille max. (Mo)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Taille maximale de l\'e-mail et de ses pièces jointes. Les e-mails plus volumineux ne seront pas traités. Définir sur 0 pour désactiver.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Comportement en cas d\'infraction',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Supprimer',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Ne rien faire',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Solution de repli : ignorer les pièces jointes volumineuses',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inactif',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Marquer comme indésirable / Garder l\'email temporairement',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Taille max. d\'une pièce jointe (Mo)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Taille maximale de chaque pièce jointe. Les pièces jointes plus grandes sont traitées selon le comportement. Mettre à 0 pour désactiver.',
 	
 	// attachment - forbidden MimeType
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Comportement en cas d\'infraction',
@@ -276,6 +284,8 @@ Dict::Add('FR FR', 'French', 'Français', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Se méfie des expéditeurs selon les résultats SPF, DKIM et DMARC signalés par le serveur de messagerie destinataire. Ne fonctionne que si ce serveur ajoute un en-tête Authentication-Results.',
 	'MailInbox:PolicyMailSize' => 'Taille de l\'email',
 	'MailInbox:PolicyMailSize+' => 'Traite les e-mails (pièces jointes comprises) dépassant la taille maximale.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Pièce jointe - Taille maximale',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Traite les e-mails dont une pièce jointe dépasse la taille maximale.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Pièce jointe - type MIME ignoré',
 	'MailInbox:PolicyAttachmentIgnoredMimeType+' => 'Les pièces jointes de ces types MIME sont ignorées. L\'e-mail lui-même est toujours traité.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Pièce jointe - type MIME interdit',

@@ -184,6 +184,8 @@ Dict::Add('FR FR', 'French', 'Français', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Un message contient une pièce jointe d\'un type interdit.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Message trop volumineux',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Un message dépasse la taille maximale.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Pièce jointe trop volumineuse',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Une pièce jointe dépasse la taille maximale.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Pas d\'objet',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Un message n\'a pas d\'objet.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Autre expéditeur que le demandeur du ticket',

@@ -142,6 +142,14 @@ Dict::Add('HU HU', 'Hungarian', 'Magyar', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Megjelölés nem kívántként / E-mail ideiglenes megőrzése',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Max. méret (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Az e-mail és mellékleteinek maximális mérete. A nagyobb e-mailek nem kerülnek feldolgozásra. A kikapcsoláshoz állítsa 0-ra.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Viselkedés szabálysértés esetén',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Üzenet törlése a postaládából',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Ne tegyen semmit',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Tartalék megoldás: nagy mellékletek figyelmen kívül hagyása',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inaktív',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Megjelölés nem kívántként / E-mail ideiglenes megőrzése',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Egy melléklet max. mérete (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Az egyes mellékletek legnagyobb mérete. A nagyobb mellékleteket a viselkedésnek megfelelően kezeli a rendszer. A kikapcsoláshoz állítsa 0-ra.',
 	
 	// Policy: attachment - forbidden MIME type
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Viselkedés szabálysértés esetén',
@@ -279,6 +287,8 @@ Dict::Add('HU HU', 'Hungarian', 'Magyar', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Nem bízik a feladókban a fogadó levelezőszerver által jelentett SPF, DKIM és DMARC eredmények alapján. Csak akkor működik, ha a szerver Authentication-Results fejlécet ad hozzá.',
 	'MailInbox:PolicyMailSize' => 'Levélméret',
 	'MailInbox:PolicyMailSize+' => 'Kezeli a maximális méretnél nagyobb e-maileket (a mellékletekkel együtt).',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Melléklet - Maximális méret',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Kezeli azokat az e-maileket, amelyeknek a melléklete nagyobb a megengedett maximális méretnél.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Melléklet - tiltott MIME-típus',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Kezeli a tiltott MIME-típusú melléklettel rendelkező e-maileket, mind a deklarált típus, mind az észlelt tartalom alapján.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Melléklet - mellőzött MIME-típus',

@@ -112,6 +112,8 @@ Dict::Add('PL PL', 'Polish', 'Polski', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Wiadomość zawiera załącznik zabronionego typu.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Wiadomość zbyt duża',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Wiadomość przekracza maksymalny rozmiar.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Załącznik jest za duży',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Załącznik przekracza maksymalny rozmiar.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Brak tematu',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Wiadomość nie ma tematu.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Nadawca inny niż zgłaszający zgłoszenia',

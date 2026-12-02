@@ -185,6 +185,8 @@ Dict::Add('CS CZ', 'Czech', 'Čeština', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Zpráva obsahuje přílohu zakázaného typu.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Zpráva je příliš velká',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Zpráva překračuje maximální velikost.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Příloha je příliš velká',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Příloha překračuje maximální velikost.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Bez předmětu',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Zpráva nemá předmět.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Jiný odesílatel než žadatel tiketu',

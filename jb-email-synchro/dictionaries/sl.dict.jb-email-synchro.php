@@ -112,6 +112,8 @@ Dict::Add('SL SI', 'Slovenian', 'Slovenščina', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Sporočilo ima prilogo prepovedane vrste.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Sporočilo je preveliko',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Sporočilo presega največjo velikost.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Priloga je prevelika',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Priloga presega največjo velikost.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Brez zadeve',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Sporočilo nima zadeve.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Drug pošiljatelj kot prijavitelj prijave',

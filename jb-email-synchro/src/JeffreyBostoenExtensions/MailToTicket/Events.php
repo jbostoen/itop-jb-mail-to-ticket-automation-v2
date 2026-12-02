@@ -116,6 +116,7 @@ enum eEvent : string {
 	//   Context arguments for all of them: step->id, step->class, step->precedence, step_details->behavior.
 
 		case POLICY_ATTACHMENT_FORBIDDEN_MIMETYPE_VIOLATION = 'policy_attachment_forbidden_mimetype_violation';
+		case POLICY_ATTACHMENT_MAX_SIZE_VIOLATION = 'policy_attachment_max_size_violation';
 		case POLICY_MAIL_SIZE_TOO_BIG_VIOLATION = 'policy_mail_size_too_big_violation';
 		case POLICY_NO_SUBJECT_VIOLATION = 'policy_no_subject_violation';
 		case POLICY_OTHER_EMAIL_CALLER_THAN_TICKET_CALLER_VIOLATION = 'policy_other_email_caller_than_ticket_caller_violation';

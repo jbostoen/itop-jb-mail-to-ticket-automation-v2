@@ -185,6 +185,8 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Een bericht heeft een bijlage van een verboden type.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Bericht te groot',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Een bericht overschrijdt de maximale grootte.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Bijlage te groot',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Een bijlage overschrijdt de maximale grootte.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Geen onderwerp',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Een bericht heeft geen onderwerp.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Andere afzender dan de aanvrager van het ticket',

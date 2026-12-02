@@ -185,6 +185,8 @@ Dict::Add('SV SV', 'Swedish', 'Svenska', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Ett meddelande har en bilaga av en förbjuden typ.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Meddelandet är för stort',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Ett meddelande överskrider den maximala storleken.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Bilagan är för stor',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'En bilaga överskrider den maximala storleken.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Inget ämne',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Ett meddelande saknar ämne.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Annan avsändare än ärendets anmälare',

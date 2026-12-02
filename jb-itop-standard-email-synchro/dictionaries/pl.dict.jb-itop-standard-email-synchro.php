@@ -142,6 +142,14 @@ Dict::Add('PL PL', 'Polish', 'Polski', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Oznacz jako niepożądane / Zachowaj tymczasowo wiadomość e-mail',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Maks. rozmiar (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Maksymalny rozmiar wiadomości e-mail wraz z załącznikami. Większe wiadomości nie będą przetwarzane. Ustaw 0, aby wyłączyć.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Zachowanie w przypadku naruszenia',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Usuń wiadomość ze skrzynki pocztowej',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Nic nie rób',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Rozwiązanie zastępcze: ignoruj duże załączniki',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Nieaktywne',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Oznacz jako niepożądane / Zachowaj tymczasowo wiadomość e-mail',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Maks. rozmiar załącznika (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Maksymalny rozmiar każdego pojedynczego załącznika. Większe załączniki są obsługiwane zgodnie z wybranym zachowaniem. Ustaw 0, aby wyłączyć.',
 	
 	// Policy: attachment - forbidden MIME type
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Zachowanie w przypadku naruszenia',
@@ -279,6 +287,8 @@ Dict::Add('PL PL', 'Polish', 'Polski', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Odmawia zaufania nadawcom na podstawie wyników SPF, DKIM i DMARC zgłaszanych przez odbierający serwer pocztowy. Działa tylko wtedy, gdy ten serwer dodaje nagłówek Authentication-Results.',
 	'MailInbox:PolicyMailSize' => 'Rozmiar wiadomości',
 	'MailInbox:PolicyMailSize+' => 'Obsługuje wiadomości e-mail (wraz z załącznikami) większe niż maksymalny rozmiar.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Załącznik - maksymalny rozmiar',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Obsługuje wiadomości e-mail z załącznikiem większym niż maksymalny rozmiar.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Załącznik - zabroniony typ MIME',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Obsługuje wiadomości z załącznikiem zabronionego typu MIME, na podstawie typu zadeklarowanego i wykrytej zawartości.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Załącznik - ignorowany typ MIME',

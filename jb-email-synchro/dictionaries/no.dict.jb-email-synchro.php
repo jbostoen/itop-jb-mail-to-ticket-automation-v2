@@ -112,6 +112,8 @@ Dict::Add('NO NO', 'Norwegian', 'Norsk', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'En melding har et vedlegg av en forbudt type.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Meldingen er for stor',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'En melding overskrider maksimal størrelse.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Vedlegget er for stort',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Et vedlegg overskrider den maksimale størrelsen.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Ingen emne',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'En melding har ikke noe emne.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Annen avsender enn sakens innmelder',

@@ -141,6 +141,14 @@ Dict::Add('SV SV', 'Swedish', 'Svenska', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Markera som oönskad / Behåll e-postmeddelandet tillfälligt',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Max. storlek (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Maximal storlek på e-postmeddelandet och dess bilagor. Större e-postmeddelanden behandlas inte. Ange 0 för att inaktivera.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Beteende vid överträdelse',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Radera meddelandet från brevlådan',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Gör ingenting',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Reservalternativ: ignorera stora bilagor',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inaktiv',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Markera som oönskad / Behåll e-postmeddelandet tillfälligt',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Max. storlek på en bilaga (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Maximal storlek för varje enskild bilaga. Större bilagor hanteras enligt beteendet. Ställ in på 0 för att inaktivera.',
 
 	// Princip: bilaga - förbjuden MIME-typ
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Beteende vid överträdelse',
@@ -278,6 +286,8 @@ Dict::Add('SV SV', 'Swedish', 'Svenska', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Misstror avsändare utifrån SPF-, DKIM- och DMARC-resultaten som den mottagande e-postservern rapporterar. Fungerar bara om servern lägger till en Authentication-Results-header.',
 	'MailInbox:PolicyMailSize' => 'E-poststorlek',
 	'MailInbox:PolicyMailSize+' => 'Hanterar e-post (inklusive bilagor) som är större än maxstorleken.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Bilaga - Maximal storlek',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Hanterar e-postmeddelanden med en bilaga som är större än den maximala storleken.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Bilaga - Förbjuden MIME-typ',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Hanterar e-post med en bilaga av en förbjuden MIME-typ, utifrån både den angivna typen och det upptäckta innehållet.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Bilaga - Ignorerad MIME-typ',

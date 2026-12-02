@@ -185,6 +185,8 @@ Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Uma mensagem tem um anexo de um tipo proibido.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Mensagem grande demais',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Uma mensagem excede o tamanho máximo.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Anexo grande demais',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Um anexo excede o tamanho máximo.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Sem assunto',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Uma mensagem não tem assunto.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Remetente diferente do solicitante do ticket',

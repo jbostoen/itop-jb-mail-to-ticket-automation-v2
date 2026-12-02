@@ -141,6 +141,14 @@ Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Marcar como indesejado / Manter o e-mail temporariamente',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Tamanho máx. (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Tamanho máximo do e-mail e dos seus anexos. E-mails maiores não serão processados. Defina como 0 para desativar.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Comportamento em caso de infração',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Eliminar a mensagem da caixa de correio',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Não fazer nada',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Alternativa: ignorar anexos grandes',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inativo',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Marcar como indesejado / Manter o e-mail temporariamente',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Tamanho máx. de um anexo (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Tamanho máximo de cada anexo individual. Anexos maiores são tratados de acordo com o comportamento. Defina como 0 para desativar.',
 
 	// Política: anexo - tipo MIME proibido
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Comportamento em caso de infração',
@@ -278,6 +286,8 @@ Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Desconfia dos remetentes com base nos resultados SPF, DKIM e DMARC informados pelo servidor de e-mail receptor. Só funciona se esse servidor adicionar um cabeçalho Authentication-Results.',
 	'MailInbox:PolicyMailSize' => 'Tamanho do e-mail',
 	'MailInbox:PolicyMailSize+' => 'Trata e-mails (incluindo anexos) maiores que o tamanho máximo.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Anexo - Tamanho máximo',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Trata e-mails com um anexo maior que o tamanho máximo.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Anexo - Tipo MIME proibido',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Trata e-mails com um anexo de um tipo MIME proibido, com base no tipo declarado e no conteúdo detectado.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Anexo - Tipo MIME ignorado',

@@ -141,6 +141,14 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Markeren als ongewenst / E-mail tijdelijk behouden',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Max. grootte (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Maximale grootte van de e-mail en de bijlagen ervan. Grotere e-mails worden niet verwerkt. Zet op 0 om uit te schakelen.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Gedrag bij overtreding',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Het bericht uit de mailbox verwijderen',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Niets doen',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Terugvaloptie: grote bijlagen negeren',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inactief',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Markeren als ongewenst / E-mail tijdelijk behouden',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Max. grootte van een bijlage (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Maximale grootte van elke afzonderlijke bijlage. Grotere bijlagen worden behandeld volgens het gedrag. Zet op 0 om uit te schakelen.',
 
 	// Beleid: bijlage - verboden MIME-type
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Gedrag bij overtreding',
@@ -278,6 +286,8 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Wantrouwt afzenders op basis van de SPF-, DKIM- en DMARC-resultaten die de ontvangende mailserver rapporteert. Werkt alleen als die server een Authentication-Results-header toevoegt.',
 	'MailInbox:PolicyMailSize' => 'E-mailgrootte',
 	'MailInbox:PolicyMailSize+' => 'Behandelt e-mails (inclusief bijlagen) die groter zijn dan de maximale grootte.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Bijlage - Maximale grootte',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Behandelt e-mails met een bijlage die groter is dan de maximale grootte.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Bijlage - Verboden MIME-type',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Behandelt e-mails met een bijlage van een verboden MIME-type, op basis van zowel het opgegeven type als de gedetecteerde inhoud.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Bijlage - Genegeerd MIME-type',

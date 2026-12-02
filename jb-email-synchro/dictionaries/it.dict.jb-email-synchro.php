@@ -185,6 +185,8 @@ Dict::Add('IT IT', 'Italian', 'Italiano', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Un messaggio contiene un allegato di un tipo vietato.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Messaggio troppo grande',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Un messaggio supera la dimensione massima.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Allegato troppo grande',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Un allegato supera la dimensione massima.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Nessun oggetto',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Un messaggio non ha oggetto.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Mittente diverso dal richiedente del ticket',

@@ -141,6 +141,14 @@ Dict::Add('DA DA', 'Danish', 'Dansk', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Marker som uønsket / Behold e-mailen midlertidigt',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Maks. størrelse (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Maksimal størrelse på e-mailen og dens vedhæftninger. Større e-mails behandles ikke. Sæt til 0 for at deaktivere.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Adfærd ved overtrædelse',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Slet beskeden fra mailboksen',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Gør intet',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Reserveløsning: ignorer store vedhæftede filer',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inaktiv',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Marker som uønsket / Behold e-mailen midlertidigt',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Maks. størrelse på en vedhæftet fil (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Maksimal størrelse på hver enkelt vedhæftet fil. Større vedhæftede filer håndteres i henhold til adfærden. Sæt til 0 for at deaktivere.',
 
 	// Politik: vedhæftning - forbudt MIME-type
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Adfærd ved overtrædelse',
@@ -278,6 +286,8 @@ Dict::Add('DA DA', 'Danish', 'Dansk', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Mistror afsendere ud fra de SPF-, DKIM- og DMARC-resultater, som den modtagende mailserver rapporterer. Virker kun, hvis serveren tilføjer en Authentication-Results-header.',
 	'MailInbox:PolicyMailSize' => 'E-mailstørrelse',
 	'MailInbox:PolicyMailSize+' => 'Håndterer mails (inklusive vedhæftede filer), der er større end den maksimale størrelse.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Vedhæftet fil - Maksimal størrelse',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Håndterer e-mails med en vedhæftet fil, der er større end den maksimale størrelse.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Vedhæftning - Forbudt MIME-type',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Håndterer mails med en vedhæftet fil af en forbudt MIME-type, ud fra både den angivne type og det registrerede indhold.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Vedhæftning - Ignoreret MIME-type',

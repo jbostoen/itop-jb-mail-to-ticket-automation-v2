@@ -141,6 +141,14 @@ Dict::Add('CS CZ', 'Czech', 'Čeština', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Označit jako nežádoucí / Dočasně ponechat e-mail',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Max. velikost (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Maximální velikost e-mailu a jeho příloh. Větší e-maily nebudou zpracovány. Nastavte na 0, chcete-li zakázat.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Chování při porušení',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Smazat zprávu ze schránky',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Nedělat nic',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Záložní řešení: ignorovat velké přílohy',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Neaktivní',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Označit jako nežádoucí / Dočasně ponechat e-mail',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Max. velikost přílohy (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Maximální velikost každé jednotlivé přílohy. Větší přílohy se zpracují podle zvoleného chování. Nastavením na 0 se funkce vypne.',
 
 	// Zásada: příloha - zakázaný typ MIME
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Chování při porušení',
@@ -278,6 +286,8 @@ Dict::Add('CS CZ', 'Czech', 'Čeština', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Nedůvěřuje odesílatelům na základě výsledků SPF, DKIM a DMARC, které hlásí přijímající poštovní server. Funguje jen tehdy, když tento server přidává hlavičku Authentication-Results.',
 	'MailInbox:PolicyMailSize' => 'Velikost pošty',
 	'MailInbox:PolicyMailSize+' => 'Zpracovává e-maily (včetně příloh), které jsou větší než maximální velikost.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Příloha - maximální velikost',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Zpracovává e-maily s přílohou větší než maximální velikost.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Příloha - zakázaný typ MIME',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Zpracovává e-maily s přílohou zakázaného typu MIME, podle deklarovaného typu i zjištěného obsahu.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Příloha - ignorovaný typ MIME',

@@ -141,6 +141,14 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Als unerwünscht markieren / E-Mail vorübergehend behalten',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Max. Größe (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Maximale Größe der E-Mail und ihrer Anhänge. Größere E-Mails werden nicht verarbeitet. Auf 0 setzen, um zu deaktivieren.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Verhalten bei Verstoß',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Die Nachricht aus dem Postfach löschen',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'Nichts tun',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Rückfalloption: große Anhänge ignorieren',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inaktiv',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Als unerwünscht markieren / E-Mail vorübergehend behalten',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Max. Größe eines Anhangs (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Maximale Größe jedes einzelnen Anhangs. Größere Anhänge werden gemäß dem Verhalten behandelt. Auf 0 setzen, um zu deaktivieren.',
 
 	// Richtlinie: Anhang - verbotener MIME-Typ
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Verhalten bei Verstoß',
@@ -278,6 +286,8 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Misstraut Absendern anhand der SPF-, DKIM- und DMARC-Ergebnisse, die der empfangende Mailserver meldet. Funktioniert nur, wenn dieser Server einen Authentication-Results-Header hinzufügt.',
 	'MailInbox:PolicyMailSize' => 'E-Mail-Größe',
 	'MailInbox:PolicyMailSize+' => 'Behandelt E-Mails (einschließlich Anhängen), die größer als die maximale Größe sind.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Anhang - Maximale Größe',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Behandelt E-Mails mit einem Anhang, der größer als die maximale Größe ist.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Anhang - Verbotener MIME-Typ',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Behandelt E-Mails mit einem Anhang eines verbotenen MIME-Typs, anhand des angegebenen Typs und des erkannten Inhalts.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Anhang - Ignorierter MIME-Typ',

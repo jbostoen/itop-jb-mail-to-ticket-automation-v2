@@ -185,6 +185,8 @@ Dict::Add('DA DA', 'Danish', 'Dansk', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'En meddelelse har en vedhæftning af en forbudt type.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Meddelelsen er for stor',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'En meddelelse overskrider den maksimale størrelse.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Vedhæftet fil for stor',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'En vedhæftet fil overskrider den maksimale størrelse.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Intet emne',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'En meddelelse har intet emne.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Anden afsender end sagens anmelder',

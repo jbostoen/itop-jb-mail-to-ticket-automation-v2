@@ -185,6 +185,8 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_forbidden_mimetype_violation+' => 'Eine Nachricht hat einen Anhang mit einem verbotenen Typ.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation' => 'Nachricht zu groß',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_mail_size_too_big_violation+' => 'Eine Nachricht überschreitet die maximale Größe.',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation' => 'Anhang zu groß',
+	'Class:MailProcessingEvent/Attribute:code/Value:policy_attachment_max_size_violation+' => 'Ein Anhang überschreitet die maximale Größe.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation' => 'Kein Betreff',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_no_subject_violation+' => 'Eine Nachricht hat keinen Betreff.',
 	'Class:MailProcessingEvent/Attribute:code/Value:policy_other_email_caller_than_ticket_caller_violation' => 'Anderer Absender als der Anrufer des Tickets',

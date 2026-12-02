@@ -141,6 +141,14 @@ Dict::Add('ES CR', 'Spanish', 'Español, Castellano', array(
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_behavior/Value:mark_as_undesired' => 'Marcar como no deseado / Mantener el correo temporalmente',
 	'Class:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB' => 'Tamaño máx. (MB)',
 	'Error:MailInboxStandard/Attribute:policy_mail_size_too_big_max_size_MB+' => 'Tamaño máximo del correo y sus adjuntos. Los correos más grandes no se procesarán. Ponga 0 para desactivar.',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior' => 'Comportamiento en caso de infracción',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:delete' => 'Eliminar el mensaje del buzón',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:do_nothing' => 'No hacer nada',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:fallback_ignore_large_attachments' => 'Alternativa: ignorar los archivos adjuntos grandes',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:inactive' => 'Inactivo',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_behavior/Value:mark_as_undesired' => 'Marcar como no deseado / Mantener el correo temporalmente',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB' => 'Tamaño máx. de un archivo adjunto (MB)',
+	'Class:MailInboxStandard/Attribute:policy_attachment_max_size_max_size_MB+' => 'Tamaño máximo de cada archivo adjunto. Los archivos adjuntos más grandes se tratan según el comportamiento. Establecer en 0 para desactivar.',
 
 	// Política: adjunto - tipo MIME prohibido
 	'Class:MailInboxStandard/Attribute:policy_attachment_forbidden_mimetype_behavior' => 'Comportamiento en caso de infracción',
@@ -278,6 +286,8 @@ Dict::Add('ES CR', 'Spanish', 'Español, Castellano', array(
 	'MailInbox:PolicySenderAuthentication+' => 'Desconfía de los remitentes según los resultados SPF, DKIM y DMARC que informa el servidor de correo receptor. Solo funciona si ese servidor agrega un encabezado Authentication-Results.',
 	'MailInbox:PolicyMailSize' => 'Tamaño del correo',
 	'MailInbox:PolicyMailSize+' => 'Gestiona los correos (con sus adjuntos) que superan el tamaño máximo.',
+	'MailInbox:PolicyAttachmentMaxSize' => 'Archivo adjunto - Tamaño máximo',
+	'MailInbox:PolicyAttachmentMaxSize+' => 'Gestiona los correos electrónicos con un archivo adjunto mayor que el tamaño máximo.',
 	'MailInbox:PolicyAttachmentForbiddenMimeType' => 'Adjunto - Tipo MIME prohibido',
 	'MailInbox:PolicyAttachmentForbiddenMimeType+' => 'Gestiona los correos con un adjunto de un tipo MIME prohibido, según el tipo declarado y el contenido detectado.',
 	'MailInbox:PolicyAttachmentIgnoredMimeType' => 'Adjunto - Tipo MIME ignorado',
