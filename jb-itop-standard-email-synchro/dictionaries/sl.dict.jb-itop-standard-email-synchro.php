@@ -67,6 +67,7 @@ Dict::Add('SL SI', 'Slovenian', 'Slovenščina', array(
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Vzorec za ujemanje v zadevi',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Vzorec naslova',
 	'Class:MailInboxStandard/Attribute:title_pattern?' => 'Uporabite sintakso PCRE, vključno z začetnim in končnim ločilom, da določite, kako izgleda sklic zahtevka (vzorec), da je mogoče e-poštna sporočila povezati z zahtevki.',
+	'MailInbox:Error:PatternInvalid' => '%1$s: vzorec "%2$s" ni veljaven regularni izraz (%3$s).',
 	'MailInbox:TitlePatternWarning' => 'Zanašajte se samo na vzorec, ki se ujema z naključnim, nepredvidljivim identifikatorjem: vsakdo, ki lahko pošlje e-pošto v ta predal in ugane ustrezen sklic, lahko doda sporočilo k temu zahtevku. Zaporedni sklic, kot je R-123456, je predvidljiv.',
 
 	'Class:MailInboxStandard/Attribute:title_pattern_ignore_patterns' => 'Prezri vzorce v zadevi (regularni izrazi, eden na vrstico)', 

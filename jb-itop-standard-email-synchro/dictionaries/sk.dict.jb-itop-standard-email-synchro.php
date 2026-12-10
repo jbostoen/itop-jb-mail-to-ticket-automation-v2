@@ -67,6 +67,7 @@ Dict::Add('SK SK', 'Slovak', 'Slovenčina', array(
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Vzor, ktorý sa má hľadať v predmete',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Vzor názvu',
 	'Class:MailInboxStandard/Attribute:title_pattern?' => 'Použite syntax PCRE vrátane začiatočného a koncového ohraničovača na určenie toho, ako vyzerá referencia tiketu (vzor), aby bolo možné e-maily prepojiť s tiketmi.',
+	'MailInbox:Error:PatternInvalid' => '%1$s: vzor "%2$s" nie je platný regulárny výraz (%3$s).',
 	'MailInbox:TitlePatternWarning' => 'Spoliehajte sa iba na vzor, ktorý zodpovedá náhodnému, neuhádnuteľnému identifikátoru: každý, kto môže poslať e-mail do tejto schránky a uhádne zodpovedajúcu referenciu, môže do tohto tiketu pridať správu. Sekvenčná referencia, ako napríklad R-123456, je predvídateľná.',
 
 	'Class:MailInboxStandard/Attribute:title_pattern_ignore_patterns' => 'Ignorovať vzory v predmete (regulárne výrazy, jeden na riadok)', 

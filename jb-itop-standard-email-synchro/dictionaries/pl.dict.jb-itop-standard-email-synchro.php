@@ -67,6 +67,7 @@ Dict::Add('PL PL', 'Polish', 'Polski', array(
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Wzorzec do dopasowania w temacie',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Wzorzec tytułu',
 	'Class:MailInboxStandard/Attribute:title_pattern?' => 'Użyj składni PCRE, wraz z początkowym i końcowym ogranicznikiem, aby określić, jak wygląda numer referencyjny zgłoszenia (wzorzec), aby wiadomości e-mail mogły być powiązane ze zgłoszeniami.',
+	'MailInbox:Error:PatternInvalid' => '%1$s: wzorzec "%2$s" nie jest prawidłowym wyrażeniem regularnym (%3$s).',
 	'MailInbox:TitlePatternWarning' => 'Używaj wyłącznie wzorca, który pasuje do losowego, niemożliwego do odgadnięcia identyfikatora: każdy, kto może wysłać wiadomość na tę skrzynkę i odgadnie pasujący numer referencyjny, może dodać wiadomość do tego zgłoszenia. Kolejny numer, taki jak R-123456, jest przewidywalny.',
 
 	'Class:MailInboxStandard/Attribute:title_pattern_ignore_patterns' => 'Ignoruj wzorce w temacie (wyrażenia regularne, jedno w wierszu)', 

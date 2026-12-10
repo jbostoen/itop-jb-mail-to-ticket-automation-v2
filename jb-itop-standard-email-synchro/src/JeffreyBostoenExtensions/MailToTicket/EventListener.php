@@ -61,6 +61,12 @@ abstract class EventListener {
 
 		EventService::RegisterListener(
 			EVENT_DB_CHECK_TO_WRITE,
+			[static::class, 'OnMailInboxStandardPatternsCheckToWrite'],
+			'MailInboxStandard'
+		);
+
+		EventService::RegisterListener(
+			EVENT_DB_CHECK_TO_WRITE,
 			[static::class, 'OnTriggerOnMailUpdateCheckToWrite'],
 			'TriggerOnMailUpdate'
 		);
@@ -180,6 +186,85 @@ abstract class EventListener {
 			$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:NotifyErrorsToMustTargetContact', lcfirst($sFieldLabel), $sTargetClass));
 
 		}
+
+	}
+
+	/**
+	 * Validates the regular expressions of the mailbox: the title pattern (a single pattern) and the pattern lists (one pattern per line).
+	 *
+	 * @param EventData $oEventData Event data. Contains the object ('object') being checked.
+	 *
+	 * @return void
+	 */
+	public static function OnMailInboxStandardPatternsCheckToWrite(EventData $oEventData) : void {
+
+		/** @var MailInboxStandard $oMailInbox */
+		$oMailInbox = $oEventData->Get('object');
+
+		$aSettings = [
+			'title_pattern' => false,
+			'title_pattern_ignore_patterns' => true,
+			'policy_undesired_pattern_patterns' => true,
+			'policy_remove_pattern_patterns' => true,
+			'policy_sender_email_address_patterns' => true,
+		];
+
+		foreach($aSettings as $sAttCode => $bMultiLine) {
+
+			$sValue = trim((string)$oMailInbox->Get($sAttCode));
+
+			if($sValue === '') {
+				continue;
+			}
+
+			$aPatterns = $bMultiLine ? Helper::SplitByLine($sValue) : [$sValue];
+			$sFieldLabel = MetaModel::GetLabel(MailInboxStandard::class, $sAttCode);
+
+			foreach($aPatterns as $sPattern) {
+
+				if($sPattern === '') {
+					continue;
+				}
+
+				$sError = static::GetRegexError($sPattern);
+
+				if($sError !== null) {
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:PatternInvalid', $sFieldLabel, $sPattern, $sError));
+				}
+
+			}
+
+		}
+
+	}
+
+	/**
+	 * Checks whether a string is a valid PCRE pattern (including delimiters).
+	 *
+	 * @param string $sPattern Pattern.
+	 *
+	 * @return string|null Error message; null when the pattern is valid.
+	 */
+	protected static function GetRegexError(string $sPattern) : ?string {
+
+		$sError = '';
+
+		set_error_handler(static function(int $iErrNo, string $sErrStr) use (&$sError) : bool {
+
+			// - The message is prefixed with the function name.
+			$sError = preg_replace('/^preg_match\(\):\s*/', '', $sErrStr);
+			return true;
+
+		});
+
+		$mResult = preg_match($sPattern, '');
+		restore_error_handler();
+
+		if($mResult !== false) {
+			return null;
+		}
+
+		return $sError !== '' ? $sError : preg_last_error_msg();
 
 	}
 

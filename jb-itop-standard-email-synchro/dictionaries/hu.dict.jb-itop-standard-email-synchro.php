@@ -67,6 +67,7 @@ Dict::Add('HU HU', 'Hungarian', 'Magyar', array(
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'A tárgyban egyeztetendő minta',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Címminta',
 	'Class:MailInboxStandard/Attribute:title_pattern?' => 'Használjon PCRE szintaxist, a kezdő és záró határolókkal együtt, annak megadásához, hogyan néz ki a jegyhivatkozás (minta), hogy az e-mailek jegyekhez köthetők legyenek.',
+	'MailInbox:Error:PatternInvalid' => '%1$s: a(z) "%2$s" minta nem érvényes reguláris kifejezés (%3$s).',
 	'MailInbox:TitlePatternWarning' => 'Csak olyan mintára támaszkodjon, amely véletlenszerű, kitalálhatatlan azonosítóra illeszkedik: bárki, aki e-mailt tud küldeni erre a postaládára és kitalál egy illeszkedő hivatkozást, üzenetet adhat hozzá a jegyhez. Egy sorszámozott hivatkozás, például R-123456, kiszámítható.',
 
 	'Class:MailInboxStandard/Attribute:title_pattern_ignore_patterns' => 'Minták mellőzése a tárgyban (reguláris kifejezések, soronként egy)', 

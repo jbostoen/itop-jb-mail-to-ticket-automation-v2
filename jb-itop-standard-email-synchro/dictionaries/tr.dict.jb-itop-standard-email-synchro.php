@@ -67,6 +67,7 @@ Dict::Add('TR TR', 'Turkish', 'Türkçe', array(
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Konuda eşleştirilecek desen',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Başlık deseni',
 	'Class:MailInboxStandard/Attribute:title_pattern?' => 'E-postaların taleplerle ilişkilendirilebilmesi için talep referansının (desenin) nasıl göründüğünü belirtmek üzere başlangıç ve bitiş sınırlayıcıları dahil PCRE söz dizimini kullanın.',
+	'MailInbox:Error:PatternInvalid' => '%1$s: "%2$s" deseni geçerli bir düzenli ifade değil (%3$s).',
 	'MailInbox:TitlePatternWarning' => 'Yalnızca rastgele, tahmin edilemez bir tanımlayıcıyla eşleşen bir desene güvenin: bu posta kutusuna e-posta gönderebilen ve eşleşen bir referansı tahmin eden herkes o talebe mesaj ekleyebilir. R-123456 gibi sıralı bir referans tahmin edilebilir.',
 
 	'Class:MailInboxStandard/Attribute:title_pattern_ignore_patterns' => 'Konudaki desenleri yoksay (düzenli ifadeler, her satırda bir tane)', 

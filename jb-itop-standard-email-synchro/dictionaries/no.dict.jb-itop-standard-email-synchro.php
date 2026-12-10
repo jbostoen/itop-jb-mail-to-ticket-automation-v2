@@ -67,6 +67,7 @@ Dict::Add('NO NO', 'Norwegian', 'Norsk', array(
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Mønster som skal samsvare i emnet',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Tittelmønster',
 	'Class:MailInboxStandard/Attribute:title_pattern?' => 'Bruk PCRE-syntaks, inkludert start- og sluttavgrenser, for å angi hvordan saksreferansen (mønsteret) ser ut slik at e-poster kan knyttes til saker.',
+	'MailInbox:Error:PatternInvalid' => '%1$s: mønsteret "%2$s" er ikke et gyldig regulært uttrykk (%3$s).',
 	'MailInbox:TitlePatternWarning' => 'Bruk kun et mønster som samsvarer med en tilfeldig identifikator som ikke kan gjettes: alle som kan sende en e-post til denne postboksen og gjetter en samsvarende referanse, kan legge til en melding i den saken. En sekvensiell referanse som R-123456 er forutsigbar.',
 
 	'Class:MailInboxStandard/Attribute:title_pattern_ignore_patterns' => 'Ignorer mønstre i emnet (regulære uttrykk, ett per linje)', 
