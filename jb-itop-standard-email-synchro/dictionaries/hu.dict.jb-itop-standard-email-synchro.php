@@ -79,6 +79,11 @@ Dict::Add('HU HU', 'Hungarian', 'Magyar', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Létrehozáskor alkalmazandó ingerek',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Inger alkalmazása közvetlenül a jegy létrehozása után, ha adott állapotban van',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'A state_code:stimulus_code párok listája (soronként egy), amely meghatározza az alkalmazandó ingert (csak új jegy létrehozása után) a jegy adott állapotához. Ez hasznos például új jegy automatikus hozzárendeléséhez. Használja a <state_code>:<stimulus_code> formátumot',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: a(z) "%2$s" sor érvénytelen. Használja a <állapotkód>:<ingerkód> formátumot.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: a(z) "%2$s" nem állapota a(z) "%3$s" célosztálynak. Érvényes állapotok: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: a(z) "%2$s" nem ingere a(z) "%3$s" célosztálynak. Érvényes ingerek: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: a(z) "%2$s" inger nem alkalmazható a(z) "%4$s" célosztály "%3$s" állapotában.',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: a(z) "%2$s" állapot egynél többször van beállítva.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Hibakeresési napló',

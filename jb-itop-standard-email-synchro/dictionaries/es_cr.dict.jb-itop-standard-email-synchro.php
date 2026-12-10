@@ -79,6 +79,11 @@ Dict::Add('ES CR', 'Spanish', 'Español, Castellano', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Estímulos a aplicar en la creación',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Aplicar un estímulo justo después de crear un ticket, cuando esté en un estado determinado',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'Una lista de codigo_estado:codigo_estimulo (uno por línea) para definir el estímulo a aplicar (solo tras crear un nuevo ticket), para el estado dado del ticket. Útil, por ejemplo, para asignar automáticamente un nuevo ticket. Use el formato <codigo_estado>:<codigo_estimulo>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: la línea "%2$s" no es válida. Utilice el formato <código_estado>:<código_estímulo>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" no es un estado de la clase de destino "%3$s". Estados válidos: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" no es un estímulo de la clase de destino "%3$s". Estímulos válidos: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: el estímulo "%2$s" no se puede aplicar en el estado "%3$s" de la clase de destino "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: el estado "%2$s" está configurado más de una vez.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Traza de depuración',

@@ -79,6 +79,11 @@ Dict::Add('CS CZ', 'Czech', 'Čeština', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Podněty k použití při vytvoření',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Použít podnět ihned po vytvoření tiketu, když je v daném stavu',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'Seznam kod_stavu:kod_podnetu (jeden na řádek) definující podnět, který se má použít (pouze po vytvoření nového tiketu), pro daný stav tiketu. Užitečné např. pro automatické přiřazení nového tiketu. Použijte formát <kod_stavu>:<kod_podnetu>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: řádek "%2$s" je neplatný. Použijte formát <kód_stavu>:<kód_podnětu>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" není stav cílové třídy "%3$s". Platné stavy: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" není podnět cílové třídy "%3$s". Platné podněty: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: podnět "%2$s" nelze použít ve stavu "%3$s" cílové třídy "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: stav "%2$s" je nakonfigurován více než jednou.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Ladicí trasování',

@@ -79,6 +79,11 @@ Dict::Add('PL PL', 'Polish', 'Polski', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Stymulacje do zastosowania przy tworzeniu',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Zastosuj stymulację zaraz po utworzeniu zgłoszenia, gdy jest ono w danym stanie',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'Lista state_code:stimulus_code (po jednym w wierszu) określająca stymulację do zastosowania (tylko po utworzeniu nowego zgłoszenia) dla danego stanu zgłoszenia. Jest to przydatne np. do automatycznego przypisania nowego zgłoszenia. Użyj formatu <state_code>:<stimulus_code>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: wiersz "%2$s" jest nieprawidłowy. Użyj formatu <kod_stanu>:<kod_bodźca>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" nie jest stanem klasy docelowej "%3$s". Prawidłowe stany: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" nie jest bodźcem klasy docelowej "%3$s". Prawidłowe bodźce: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: bodziec "%2$s" nie może zostać zastosowany w stanie "%3$s" klasy docelowej "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: stan "%2$s" został skonfigurowany więcej niż raz.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Ślad debugowania',

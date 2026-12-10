@@ -79,6 +79,11 @@ Dict::Add('FR FR', 'French', 'Français', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Stimuli à appliquer lors de la création',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Appliquer un stimulus juste après la création d\'un ticket, quand il est dans un état donné',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'Utilisez le format <code_etat>:<code_stimulus> (un par ligne), appliqué uniquement après la création d\'un nouveau ticket. Utile par exemple pour assigner automatiquement un nouveau ticket.',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s : la ligne "%2$s" est invalide. Utilisez le format <code_etat>:<code_stimulus>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s : "%2$s" n\'est pas un état de la classe cible "%3$s". États valides : %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s : "%2$s" n\'est pas un stimulus de la classe cible "%3$s". Stimuli valides : %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s : le stimulus "%2$s" ne peut pas être appliqué dans l\'état "%3$s" de la classe cible "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s : l\'état "%2$s" est configuré plusieurs fois.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Activer la trace',

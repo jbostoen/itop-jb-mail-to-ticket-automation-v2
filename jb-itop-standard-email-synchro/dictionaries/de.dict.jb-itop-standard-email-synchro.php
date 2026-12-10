@@ -79,6 +79,11 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Anzuwendende Stimuli bei Erstellung',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Einen Stimulus direkt nach der Erstellung eines Tickets anwenden, wenn es sich in einem bestimmten Zustand befindet',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'Eine Liste von Zustandscode:Stimuluscode (einer pro Zeile), um den anzuwendenden Stimulus festzulegen (nur nach dem Erstellen eines neuen Tickets), für den jeweiligen Zustand des Tickets. Nützlich z. B., um ein neues Ticket automatisch zuzuweisen. Format: <Zustandscode>:<Stimuluscode>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: Die Zeile "%2$s" ist ungültig. Verwenden Sie das Format <zustandscode>:<stimuluscode>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" ist kein Zustand der Zielklasse "%3$s". Gültige Zustände: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" ist kein Stimulus der Zielklasse "%3$s". Gültige Stimuli: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: Der Stimulus "%2$s" kann im Zustand "%3$s" der Zielklasse "%4$s" nicht angewendet werden.',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: Der Zustand "%2$s" ist mehr als einmal konfiguriert.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Debug-Trace',

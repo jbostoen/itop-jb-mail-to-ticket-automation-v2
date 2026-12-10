@@ -61,6 +61,12 @@ abstract class EventListener {
 
 		EventService::RegisterListener(
 			EVENT_DB_CHECK_TO_WRITE,
+			[static::class, 'OnMailInboxStandardStimuliCheckToWrite'],
+			'MailInboxStandard'
+		);
+
+		EventService::RegisterListener(
+			EVENT_DB_CHECK_TO_WRITE,
 			[static::class, 'OnTriggerOnMailUpdateCheckToWrite'],
 			'TriggerOnMailUpdate'
 		);
@@ -178,6 +184,90 @@ abstract class EventListener {
 
 			$sFieldLabel = MetaModel::GetLabel(get_class($oMailInbox), 'notify_errors_to');
 			$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:NotifyErrorsToMustTargetContact', lcfirst($sFieldLabel), $sTargetClass));
+
+		}
+
+	}
+
+	/**
+	 * Validates the stimuli settings (one "<state_code>:<stimulus_code>" per line) against the lifecycle of the target class.
+	 *
+	 * @param EventData $oEventData Event data. Contains the object ('object') being checked.
+	 *
+	 * @return void
+	 */
+	public static function OnMailInboxStandardStimuliCheckToWrite(EventData $oEventData) : void {
+
+		/** @var MailInboxStandard $oMailInbox */
+		$oMailInbox = $oEventData->Get('object');
+		$sTargetClass = $oMailInbox->Get('target_class');
+
+		if(!MetaModel::IsValidClass($sTargetClass)) {
+			return;
+		}
+
+		$aStimuli = array_keys(MetaModel::EnumStimuli($sTargetClass));
+		$aStates = array_keys(MetaModel::EnumStates($sTargetClass));
+
+		foreach(['stimuli', 'stimuli_on_create'] as $sAttCode) {
+
+			$sValue = trim((string)$oMailInbox->Get($sAttCode));
+
+			if($sValue === '') {
+				continue;
+			}
+
+			$sFieldLabel = MetaModel::GetLabel(MailInboxStandard::class, $sAttCode);
+			$aSeenStates = [];
+
+			foreach(Helper::SplitByLine($sValue) as $sLine) {
+
+				if($sLine === '') {
+					continue;
+				}
+
+				$bValidLine = (preg_match('/^([^:]+):(.*)$/', $sLine, $aMatches) === 1);
+				$sState = $bValidLine ? trim($aMatches[1]) : '';
+				$sStimulus = $bValidLine ? trim($aMatches[2]) : '';
+
+				if($sState === '' || $sStimulus === '') {
+
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:StimuliInvalidLine', $sFieldLabel, $sLine));
+					continue;
+
+				}
+
+				if(!in_array($sState, $aStates, true)) {
+
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:StimuliUnknownState', $sFieldLabel, $sState, $sTargetClass, implode(', ', $aStates) ?: '-'));
+					continue;
+
+				}
+
+				if(!in_array($sStimulus, $aStimuli, true)) {
+
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:StimuliUnknownStimulus', $sFieldLabel, $sStimulus, $sTargetClass, implode(', ', $aStimuli) ?: '-'));
+					continue;
+
+				}
+
+				if(!array_key_exists($sStimulus, MetaModel::EnumTransitions($sTargetClass, $sState))) {
+
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:StimuliNoTransition', $sFieldLabel, $sStimulus, $sState, $sTargetClass));
+					continue;
+
+				}
+
+				if(isset($aSeenStates[$sState])) {
+
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:StimuliDuplicateState', $sFieldLabel, $sState));
+					continue;
+
+				}
+
+				$aSeenStates[$sState] = true;
+
+			}
 
 		}
 

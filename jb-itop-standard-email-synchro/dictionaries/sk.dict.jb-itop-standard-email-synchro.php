@@ -79,6 +79,11 @@ Dict::Add('SK SK', 'Slovak', 'Slovenčina', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Stimuly na použitie pri vytvorení',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Použiť stimul hneď po vytvorení tiketu, keď je v danom stave',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'Zoznam state_code:stimulus_code (jeden na riadok) určujúci stimul, ktorý sa má použiť (iba po vytvorení nového tiketu) pre daný stav tiketu. Je to užitočné napríklad na automatické pridelenie nového tiketu. Použite formát <state_code>:<stimulus_code>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: riadok "%2$s" je neplatný. Použite formát <kód_stavu>:<kód_podnetu>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" nie je stav cieľovej triedy "%3$s". Platné stavy: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" nie je podnet cieľovej triedy "%3$s". Platné podnety: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: podnet "%2$s" sa nedá použiť v stave "%3$s" cieľovej triedy "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: stav "%2$s" je nakonfigurovaný viac ako raz.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Ladiaca stopa',

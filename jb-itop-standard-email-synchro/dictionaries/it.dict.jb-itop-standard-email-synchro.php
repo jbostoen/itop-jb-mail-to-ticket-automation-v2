@@ -79,6 +79,11 @@ Dict::Add('IT IT', 'Italian', 'Italiano', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Stimoli da applicare alla creazione',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Applicare uno stimolo subito dopo la creazione di un ticket, quando si trova in un determinato stato',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'Un elenco di codice_stato:codice_stimolo (uno per riga) per definire lo stimolo da applicare (solo dopo la creazione di un nuovo ticket), per lo stato dato del ticket. Utile ad esempio per assegnare automaticamente un nuovo ticket. Usare il formato <codice_stato>:<codice_stimolo>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: la riga "%2$s" non è valida. Utilizzare il formato <codice_stato>:<codice_stimolo>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" non è uno stato della classe di destinazione "%3$s". Stati validi: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" non è uno stimolo della classe di destinazione "%3$s". Stimoli validi: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: lo stimolo "%2$s" non può essere applicato nello stato "%3$s" della classe di destinazione "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: lo stato "%2$s" è configurato più di una volta.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Traccia di debug',

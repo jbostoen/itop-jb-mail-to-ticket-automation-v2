@@ -79,6 +79,11 @@ Dict::Add('TR TR', 'Turkish', 'Türkçe', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Oluşturma sırasında uygulanacak uyarıcılar',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Bir talep oluşturulduktan hemen sonra, belirli bir durumdayken bir uyarıcı uygula',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'Talebin belirtilen durumu için uygulanacak uyarıcıyı (yalnızca yeni bir talep oluşturduktan sonra) tanımlayan state_code:stimulus_code listesi (her satırda bir tane). Örneğin yeni bir talebi otomatik olarak atamak için kullanışlıdır. <state_code>:<stimulus_code> biçimini kullanın',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: "%2$s" satırı geçersiz. <durum_kodu>:<uyarı_kodu> biçimini kullanın.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s", "%3$s" hedef sınıfının bir durumu değil. Geçerli durumlar: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s", "%3$s" hedef sınıfının bir uyarısı değil. Geçerli uyarılar: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: "%2$s" uyarısı, "%4$s" hedef sınıfının "%3$s" durumunda uygulanamaz.',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: "%2$s" durumu birden fazla kez yapılandırılmış.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Hata ayıklama izi',

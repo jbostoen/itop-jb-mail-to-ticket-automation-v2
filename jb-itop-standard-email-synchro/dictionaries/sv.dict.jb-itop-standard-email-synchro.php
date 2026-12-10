@@ -79,6 +79,11 @@ Dict::Add('SV SV', 'Swedish', 'Svenska', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Stimuli att tillämpa vid skapande',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Tillämpa en stimulus direkt efter att ett ärende har skapats, när det är i ett visst tillstånd',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'En lista med tillståndskod:stimulikod (en per rad) för att definiera vilken stimulus som ska tillämpas (endast efter att ett nytt ärende skapats), för ärendets givna tillstånd. Användbart t.ex. för att automatiskt tilldela ett nytt ärende. Använd formatet <tillståndskod>:<stimulikod>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: raden "%2$s" är ogiltig. Använd formatet <tillståndskod>:<stimuluskod>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" är inte ett tillstånd i målklassen "%3$s". Giltiga tillstånd: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" är inte en stimulus i målklassen "%3$s". Giltiga stimuli: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: stimulus "%2$s" kan inte tillämpas i tillståndet "%3$s" i målklassen "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: tillståndet "%2$s" är konfigurerat mer än en gång.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Felsökningsspår',

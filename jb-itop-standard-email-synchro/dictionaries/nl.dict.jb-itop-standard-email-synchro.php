@@ -79,6 +79,11 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Toe te passen stimuli bij aanmaken',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Pas een stimulus toe meteen nadat een ticket is aangemaakt, wanneer het in een bepaalde status verkeert',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'Een lijst van statuscode:stimuluscode (één per regel) om de toe te passen stimulus te bepalen (enkel na het aanmaken van een nieuw ticket), voor de gegeven status van het ticket. Dit is bijvoorbeeld handig om een nieuw ticket automatisch toe te wijzen. Gebruik het formaat <statuscode>:<stimuluscode>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: de regel "%2$s" is ongeldig. Gebruik het formaat <statuscode>:<stimuluscode>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" is geen status van de doelklasse "%3$s". Geldige statussen: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" is geen stimulus van de doelklasse "%3$s". Geldige stimuli: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: de stimulus "%2$s" kan niet worden toegepast in de status "%3$s" van de doelklasse "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: de status "%2$s" is meer dan één keer ingesteld.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Foutopsporingslog',

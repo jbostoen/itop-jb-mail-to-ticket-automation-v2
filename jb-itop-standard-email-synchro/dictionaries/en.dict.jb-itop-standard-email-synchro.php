@@ -79,6 +79,11 @@ Dict::Add('EN US', 'English', 'English', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Stimuli to apply on creation',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Apply a stimulus right after a ticket has been created, when it is in a given state',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'A list of state_code:stimulus_code (one per line) to define the stimulus to apply (only after creating a new ticket), for the given state of the ticket. This is useful for example to automatically assign a new ticket. Use the format <state_code>:<stimulus_code>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: the line "%2$s" is invalid. Use the format <state_code>:<stimulus_code>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" is not a state of the target class "%3$s". Valid states: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" is not a stimulus of the target class "%3$s". Valid stimuli: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: the stimulus "%2$s" cannot be applied in the state "%3$s" of the target class "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: the state "%2$s" is configured more than once.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Debug trace',

@@ -79,6 +79,11 @@ Dict::Add('DA DA', 'Danish', 'Dansk', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Stimuli der skal anvendes ved oprettelse',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Anvend en stimulus lige efter en sag er oprettet, når den er i en given tilstand',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'En liste af tilstandskode:stimuluskode (én pr. linje), der definerer hvilken stimulus der skal anvendes (kun efter oprettelse af en ny sag), for sagens givne tilstand. Nyttigt fx til automatisk at tildele en ny sag. Brug formatet <tilstandskode>:<stimuluskode>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: linjen "%2$s" er ugyldig. Brug formatet <tilstandskode>:<stimuluskode>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" er ikke en tilstand i målklassen "%3$s". Gyldige tilstande: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" er ikke en stimulus i målklassen "%3$s". Gyldige stimuli: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: stimulus "%2$s" kan ikke anvendes i tilstanden "%3$s" i målklassen "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: tilstanden "%2$s" er konfigureret mere end én gang.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Fejlfindingsspor',

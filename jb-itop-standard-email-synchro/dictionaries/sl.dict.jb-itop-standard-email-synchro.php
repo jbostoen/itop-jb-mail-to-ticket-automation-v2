@@ -79,6 +79,11 @@ Dict::Add('SL SI', 'Slovenian', 'Slovenščina', array(
 	'Class:MailInboxStandard/Attribute:stimuli_on_create' => 'Dražljaji, ki se uporabijo ob ustvarjanju',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create+' => 'Uporabi dražljaj takoj po ustvarjanju zahtevka, ko je v določenem stanju',
 	'Class:MailInboxStandard/Attribute:stimuli_on_create?' => 'Seznam state_code:stimulus_code (eden na vrstico), ki določa dražljaj za uporabo (samo po ustvarjanju novega zahtevka) za dano stanje zahtevka. To je uporabno na primer za samodejno dodelitev novega zahtevka. Uporabite obliko <state_code>:<stimulus_code>',
+	'MailInbox:Error:StimuliInvalidLine' => '%1$s: vrstica "%2$s" ni veljavna. Uporabite obliko <koda_stanja>:<koda_dražljaja>.',
+	'MailInbox:Error:StimuliUnknownState' => '%1$s: "%2$s" ni stanje ciljnega razreda "%3$s". Veljavna stanja: %4$s.',
+	'MailInbox:Error:StimuliUnknownStimulus' => '%1$s: "%2$s" ni dražljaj ciljnega razreda "%3$s". Veljavni dražljaji: %4$s.',
+	'MailInbox:Error:StimuliNoTransition' => '%1$s: dražljaja "%2$s" ni mogoče uporabiti v stanju "%3$s" ciljnega razreda "%4$s".',
+	'MailInbox:Error:StimuliDuplicateState' => '%1$s: stanje "%2$s" je nastavljeno večkrat.',
 
 
 	'Class:MailInboxStandard/Attribute:trace' => 'Sled razhroščevanja',
