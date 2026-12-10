@@ -278,6 +278,8 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Der Attributcode des Journals muss ein gültiges Attribut der Zielklasse \'%1$s\' sein.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Entweder der Attributcode der Beschreibung oder der Attributcode des Journals muss ein gültiges Attribut der Zielklasse \'%1$s\' sein.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Das Beschreibungsattribut \'%1$s\' der Zielklasse \'%2$s\' hat keine maximale Größe und kann nicht zur Speicherung der anfänglichen Ticketbeschreibung verwendet werden.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'Das Beschreibungsattribut "%1$s" ist kein Attribut der Zielklasse "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'Das Beschreibungsattribut "%1$s" der Zielklasse "%2$s" muss ein beschreibbares Textattribut sein.',
 
 	// Schritte
 	'MailInbox:StepAttachmentCriteria' => 'Eingebettete E-Mail-Bilder',

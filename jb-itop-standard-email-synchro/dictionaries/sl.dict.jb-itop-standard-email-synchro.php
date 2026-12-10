@@ -279,6 +279,8 @@ Dict::Add('SL SI', 'Slovenian', 'Slovenščina', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Koda atributa dnevnika primera mora biti veljaven atribut ciljnega razreda \'%1$s\'.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Koda atributa opisa ali koda atributa dnevnika primera mora biti veljaven atribut ciljnega razreda \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Atribut opisa \'%1$s\' ciljnega razreda \'%2$s\' nima največje velikosti in ga ni mogoče uporabiti za shranjevanje začetnega opisa zahtevka.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'Atribut opisa "%1$s" ni atribut ciljnega razreda "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'Atribut opisa "%1$s" ciljnega razreda "%2$s" mora biti besedilni atribut, ki ga je mogoče pisati.',
 
 	// Steps
 	'MailInbox:StepAttachmentCriteria' => 'Vdelane slike v e-pošti',

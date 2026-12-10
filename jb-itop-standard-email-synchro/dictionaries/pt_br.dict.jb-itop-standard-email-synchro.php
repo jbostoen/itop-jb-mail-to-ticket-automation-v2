@@ -278,6 +278,8 @@ Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'O código do atributo do diário deve ser um atributo válido da classe de destino \'%1$s\'.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'O código do atributo de descrição ou o código do atributo do diário deve ser um atributo válido da classe de destino \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'O atributo de descrição \'%1$s\' da classe de destino \'%2$s\' não tem um tamanho máximo e não pode ser usado para armazenar a descrição inicial do ticket.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'O atributo de descrição "%1$s" não é um atributo da classe de destino "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'O atributo de descrição "%1$s" da classe de destino "%2$s" deve ser um atributo de texto gravável.',
 
 	// Passos
 	'MailInbox:StepAttachmentCriteria' => 'Imagens de e-mail incorporadas',

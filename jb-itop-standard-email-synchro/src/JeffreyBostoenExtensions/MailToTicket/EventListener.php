@@ -20,6 +20,7 @@ use Combodo\iTop\Service\Events\EventService;
 use const EVENT_DB_CHECK_TO_WRITE;
 
 // iTop classes.
+use AttributeText;
 use MailInboxStandard;
 use TriggerOnMailUpdate;
 
@@ -108,11 +109,23 @@ abstract class EventListener {
 		$sAttCodeDescription = trim($oMailInbox->Get('attcode_description'));
 		$sAttCodeCaseLog = trim($oMailInbox->Get('attcode_caselog'));
 
-		if($sAttCodeDescription !== '' && MetaModel::IsValidAttCode($sTargetClass, $sAttCodeDescription)) {
+		if($sAttCodeDescription !== '') {
 
-			if(MetaModel::GetAttributeDef($sTargetClass, $sAttCodeDescription)->GetMaxSize() === null) {
+			if(!MetaModel::IsValidAttCode($sTargetClass, $sAttCodeDescription)) {
 
-				$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:DescriptionAttCodeMustHaveMaxSize', $sAttCodeDescription, $sTargetClass));
+				$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:DescriptionAttCodeInvalid', $sAttCodeDescription, $sTargetClass));
+
+			}
+			else {
+
+				$oDescriptionAttDef = MetaModel::GetAttributeDef($sTargetClass, $sAttCodeDescription);
+
+				if(!$oDescriptionAttDef->IsWritable() || !($oDescriptionAttDef instanceof AttributeText)) {
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:DescriptionAttCodeMustBeWritableText', $sAttCodeDescription, $sTargetClass));
+				}
+				elseif($oDescriptionAttDef->GetMaxSize() === null) {
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:DescriptionAttCodeMustHaveMaxSize', $sAttCodeDescription, $sTargetClass));
+				}
 
 			}
 

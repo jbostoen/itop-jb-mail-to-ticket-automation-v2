@@ -279,6 +279,8 @@ Dict::Add('NO NO', 'Norwegian', 'Norsk', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Saksloggens attributtkode må være et gyldig attributt for målklassen \'%1$s\'.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Enten beskrivelsens attributtkode eller saksloggens attributtkode må være et gyldig attributt for målklassen \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Beskrivelsesattributtet \'%1$s\' i målklassen \'%2$s\' har ingen maksimal størrelse og kan ikke brukes til å lagre den innledende saksbeskrivelsen.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'Beskrivelsesattributtet "%1$s" er ikke et attributt i målklassen "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'Beskrivelsesattributtet "%1$s" i målklassen "%2$s" må være et skrivbart tekstattributt.',
 
 	// Steps
 	'MailInbox:StepAttachmentCriteria' => 'Innebygde e-postbilder',

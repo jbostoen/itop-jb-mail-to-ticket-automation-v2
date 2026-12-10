@@ -278,6 +278,8 @@ Dict::Add('DA DA', 'Danish', 'Dansk', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Sagsloggens attributkode skal være en gyldig attribut for målklassen \'%1$s\'.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Enten beskrivelsesattributkoden eller sagsloggens attributkode skal være en gyldig attribut for målklassen \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Beskrivelsesattributten \'%1$s\' for målklassen \'%2$s\' har ikke en maksimal størrelse og kan ikke bruges til at gemme sagens oprindelige beskrivelse.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'Beskrivelsesattributten "%1$s" er ikke en attribut i målklassen "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'Beskrivelsesattributten "%1$s" i målklassen "%2$s" skal være en skrivbar tekstattribut.',
 
 	// Trin
 	'MailInbox:StepAttachmentCriteria' => 'Indlejrede billeder i e-mail',

@@ -278,6 +278,8 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'De attribuutcode van het logboek moet een geldig attribuut zijn van de doelklasse \'%1$s\'.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Ofwel de attribuutcode van de omschrijving, ofwel die van het logboek moet een geldig attribuut zijn van de doelklasse \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Het omschrijvingsattribuut \'%1$s\' van de doelklasse \'%2$s\' heeft geen maximale grootte en kan niet worden gebruikt om de initiële ticketomschrijving op te slaan.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'Het beschrijvingsattribuut "%1$s" is geen attribuut van de doelklasse "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'Het beschrijvingsattribuut "%1$s" van de doelklasse "%2$s" moet een beschrijfbaar tekstattribuut zijn.',
 
 	// Stappen
 	'MailInbox:StepAttachmentCriteria' => 'Ingesloten e-mailafbeeldingen',

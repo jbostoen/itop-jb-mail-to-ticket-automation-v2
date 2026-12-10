@@ -278,6 +278,8 @@ Dict::Add('IT IT', 'Italian', 'Italiano', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Il codice dell\'attributo del diario deve essere un attributo valido della classe di destinazione \'%1$s\'.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Il codice dell\'attributo di descrizione o il codice dell\'attributo del diario deve essere un attributo valido della classe di destinazione \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'L\'attributo di descrizione \'%1$s\' della classe di destinazione \'%2$s\' non ha una dimensione massima e non può essere usato per memorizzare la descrizione iniziale del ticket.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'L\'attributo della descrizione "%1$s" non è un attributo della classe di destinazione "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'L\'attributo della descrizione "%1$s" della classe di destinazione "%2$s" deve essere un attributo di testo scrivibile.',
 
 	// Passi
 	'MailInbox:StepAttachmentCriteria' => 'Immagini incorporate nell\'e-mail',

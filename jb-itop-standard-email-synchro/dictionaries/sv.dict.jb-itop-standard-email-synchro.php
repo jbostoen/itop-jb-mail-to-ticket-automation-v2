@@ -278,6 +278,8 @@ Dict::Add('SV SV', 'Swedish', 'Svenska', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Ärendeloggens attributkod måste vara ett giltigt attribut för målklassen \'%1$s\'.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Antingen beskrivningsattributkoden eller ärendeloggens attributkod måste vara ett giltigt attribut för målklassen \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Beskrivningsattributet \'%1$s\' för målklassen \'%2$s\' har ingen maximal storlek och kan inte användas för att lagra ärendets ursprungliga beskrivning.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'Beskrivningsattributet "%1$s" är inte ett attribut i målklassen "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'Beskrivningsattributet "%1$s" i målklassen "%2$s" måste vara ett skrivbart textattribut.',
 
 	// Steg
 	'MailInbox:StepAttachmentCriteria' => 'Inbäddade e-postbilder',

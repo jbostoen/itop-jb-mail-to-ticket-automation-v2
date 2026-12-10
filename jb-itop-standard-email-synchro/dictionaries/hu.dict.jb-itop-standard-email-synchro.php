@@ -279,6 +279,8 @@ Dict::Add('HU HU', 'Hungarian', 'Magyar', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Az esetnapló attribútumkódja a(z) \'%1$s\' célosztály érvényes attribútuma kell, hogy legyen.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'A leírás attribútumkódjának vagy az esetnapló attribútumkódjának a(z) \'%1$s\' célosztály érvényes attribútuma kell, hogy legyen.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'A(z) \'%2$s\' célosztály \'%1$s\' leírás attribútumának nincs maximális mérete, ezért nem használható a jegy kezdeti leírásának tárolására.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'A(z) "%1$s" leíró attribútum nem attribútuma a(z) "%2$s" célosztálynak.',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'A(z) "%2$s" célosztály "%1$s" leíró attribútumának írható szöveges attribútumnak kell lennie.',
 
 	// Steps
 	'MailInbox:StepAttachmentCriteria' => 'Beágyazott e-mail képek',

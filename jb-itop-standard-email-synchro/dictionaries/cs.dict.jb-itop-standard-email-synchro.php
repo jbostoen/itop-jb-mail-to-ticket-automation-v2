@@ -278,6 +278,8 @@ Dict::Add('CS CZ', 'Czech', 'Čeština', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Kód atributu deníku musí být platným atributem cílové třídy \'%1$s\'.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Buď kód atributu popisu, nebo kód atributu deníku musí být platným atributem cílové třídy \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Atribut popisu \'%1$s\' cílové třídy \'%2$s\' nemá maximální velikost a nelze jej použít k uložení počátečního popisu tiketu.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'Atribut popisu "%1$s" není atribut cílové třídy "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'Atribut popisu "%1$s" cílové třídy "%2$s" musí být zapisovatelný textový atribut.',
 
 	// Kroky
 	'MailInbox:StepAttachmentCriteria' => 'Vložené obrázky v e-mailu',

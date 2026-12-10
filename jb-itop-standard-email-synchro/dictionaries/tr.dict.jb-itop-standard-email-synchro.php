@@ -279,6 +279,8 @@ Dict::Add('TR TR', 'Turkish', 'Türkçe', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Vaka günlüğü öznitelik kodu, \'%1$s\' hedef sınıfının geçerli bir özniteliği olmalıdır.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Açıklama öznitelik kodu veya vaka günlüğü öznitelik kodu, \'%1$s\' hedef sınıfının geçerli bir özniteliği olmalıdır.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => '\'%2$s\' hedef sınıfının \'%1$s\' açıklama özniteliğinin maksimum boyutu yoktur ve ilk talep açıklamasını saklamak için kullanılamaz.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => '"%1$s" açıklama özniteliği, "%2$s" hedef sınıfının bir özniteliği değil.',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => '"%2$s" hedef sınıfının "%1$s" açıklama özniteliği, yazılabilir bir metin özniteliği olmalıdır.',
 
 	// Steps
 	'MailInbox:StepAttachmentCriteria' => 'Gömülü e-posta görüntüleri',

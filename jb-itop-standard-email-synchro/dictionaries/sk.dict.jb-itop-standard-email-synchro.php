@@ -279,6 +279,8 @@ Dict::Add('SK SK', 'Slovak', 'Slovenčina', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Kód atribútu záznamu prípadu musí byť platný atribút cieľovej triedy \'%1$s\'.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Kód atribútu popisu alebo kód atribútu záznamu prípadu musí byť platný atribút cieľovej triedy \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Atribút popisu \'%1$s\' cieľovej triedy \'%2$s\' nemá maximálnu veľkosť a nemožno ho použiť na uloženie počiatočného popisu tiketu.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'Atribút popisu "%1$s" nie je atribút cieľovej triedy "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'Atribút popisu "%1$s" cieľovej triedy "%2$s" musí byť zapisovateľný textový atribút.',
 
 	// Steps
 	'MailInbox:StepAttachmentCriteria' => 'Vložené obrázky v e-mailoch',

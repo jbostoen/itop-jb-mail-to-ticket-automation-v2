@@ -279,6 +279,8 @@ Dict::Add('PL PL', 'Polish', 'Polski', array(
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Kod atrybutu dziennika zdarzeń musi być prawidłowym atrybutem klasy docelowej \'%1$s\'.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Kod atrybutu opisu lub kod atrybutu dziennika zdarzeń musi być prawidłowym atrybutem klasy docelowej \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Atrybut opisu \'%1$s\' klasy docelowej \'%2$s\' nie ma maksymalnego rozmiaru i nie może służyć do przechowywania początkowego opisu zgłoszenia.',
+	'MailInbox:Error:DescriptionAttCodeInvalid' => 'Atrybut opisu "%1$s" nie jest atrybutem klasy docelowej "%2$s".',
+	'MailInbox:Error:DescriptionAttCodeMustBeWritableText' => 'Atrybut opisu "%1$s" klasy docelowej "%2$s" musi być zapisywalnym atrybutem tekstowym.',
 
 	// Steps
 	'MailInbox:StepAttachmentCriteria' => 'Obrazy osadzone w wiadomościach e-mail',
