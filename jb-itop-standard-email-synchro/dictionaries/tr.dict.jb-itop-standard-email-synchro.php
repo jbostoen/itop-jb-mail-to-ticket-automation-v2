@@ -324,6 +324,7 @@ Dict::Add('TR TR', 'Turkish', 'Türkçe', array(
 
 	// Validation messages
 	'MailInbox:Error:NotifyErrorsToMustTargetContact' => '%1$s öğesini seçen sorgu, \'%2$s\' değil, \'Contact\' sınıfını (veya \'Person\' ya da \'Team\' gibi bir alt sınıfı) hedeflemelidir.',
+	'MailInbox:Error:NotifyErrorsToInvalidOQL' => '%1$s seçimi için kullanılan sorgu geçerli değil: %2$s',
 	'Class:TriggerOnMailUpdate/Error:InvalidFilterArgument' => '%1$s: desteklenmeyen sorgu bağımsız değişkeni \':%2$s\'. Kullanılabilir: :this->(hedef sınıfın özniteliği), :sender->(Person özniteliği), :mail->(şunlardan biri: %3$s), %4$s.',
 
 	'Menu:MailInboxes' => 'Gelen e-posta kutuları',

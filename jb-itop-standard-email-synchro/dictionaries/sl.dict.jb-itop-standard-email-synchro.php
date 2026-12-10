@@ -324,6 +324,7 @@ Dict::Add('SL SI', 'Slovenian', 'Slovenščina', array(
 
 	// Validation messages
 	'MailInbox:Error:NotifyErrorsToMustTargetContact' => 'Poizvedba za izbiro %1$s mora ciljati na razred \'Contact\' (ali podrazred, kot sta \'Person\' ali \'Team\'), ne na \'%2$s\'.',
+	'MailInbox:Error:NotifyErrorsToInvalidOQL' => 'Poizvedba za izbiro %1$s ni veljavna: %2$s',
 	'Class:TriggerOnMailUpdate/Error:InvalidFilterArgument' => '%1$s: nepodprt argument poizvedbe \':%2$s\'. Na voljo: :this->(atribut ciljnega razreda), :sender->(atribut razreda Person), :mail->(eden od: %3$s), %4$s.',
 
 	'Menu:MailInboxes' => 'Dohodni e-poštni predali',

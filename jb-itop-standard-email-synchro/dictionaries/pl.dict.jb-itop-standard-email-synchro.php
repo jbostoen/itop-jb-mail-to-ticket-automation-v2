@@ -324,6 +324,7 @@ Dict::Add('PL PL', 'Polish', 'Polski', array(
 
 	// Validation messages
 	'MailInbox:Error:NotifyErrorsToMustTargetContact' => 'Zapytanie wybierające %1$s musi dotyczyć klasy \'Contact\' (lub jej podklasy, takiej jak \'Person\' lub \'Team\'), a nie \'%2$s\'.',
+	'MailInbox:Error:NotifyErrorsToInvalidOQL' => 'Zapytanie wybierające %1$s jest nieprawidłowe: %2$s',
 	'Class:TriggerOnMailUpdate/Error:InvalidFilterArgument' => '%1$s: nieobsługiwany argument zapytania \':%2$s\'. Dostępne: :this->(atrybut klasy docelowej), :sender->(atrybut klasy Person), :mail->(jedno z: %3$s), %4$s.',
 
 	'Menu:MailInboxes' => 'Skrzynki odbiorcze wiadomości e-mail',

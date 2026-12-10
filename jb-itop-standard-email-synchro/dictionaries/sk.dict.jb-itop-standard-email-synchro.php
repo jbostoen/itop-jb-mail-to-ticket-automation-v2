@@ -324,6 +324,7 @@ Dict::Add('SK SK', 'Slovak', 'Slovenčina', array(
 
 	// Validation messages
 	'MailInbox:Error:NotifyErrorsToMustTargetContact' => 'Dotaz na výber %1$s musí cieliť na triedu \'Contact\' (alebo podtriedu, ako \'Person\' alebo \'Team\'), nie na \'%2$s\'.',
+	'MailInbox:Error:NotifyErrorsToInvalidOQL' => 'Dotaz na výber %1$s nie je platný: %2$s',
 	'Class:TriggerOnMailUpdate/Error:InvalidFilterArgument' => '%1$s: nepodporovaný argument dotazu \':%2$s\'. Dostupné: :this->(atribút cieľovej triedy), :sender->(atribút triedy Person), :mail->(jeden z: %3$s), %4$s.',
 
 	'Menu:MailInboxes' => 'Prichádzajúce e-mailové schránky',

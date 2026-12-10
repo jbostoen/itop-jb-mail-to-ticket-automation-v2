@@ -324,6 +324,7 @@ Dict::Add('HU HU', 'Hungarian', 'Magyar', array(
 
 	// Validation messages
 	'MailInbox:Error:NotifyErrorsToMustTargetContact' => 'A(z) %1$s kiválasztására szolgáló lekérdezésnek a \'Contact\' osztályt (vagy egy alosztályát, például \'Person\' vagy \'Team\') kell céloznia, nem a(z) \'%2$s\' osztályt.',
+	'MailInbox:Error:NotifyErrorsToInvalidOQL' => 'A(z) %1$s kiválasztására szolgáló lekérdezés érvénytelen: %2$s',
 	'Class:TriggerOnMailUpdate/Error:InvalidFilterArgument' => '%1$s: nem támogatott lekérdezési argumentum: \':%2$s\'. Elérhető: :this->(a célosztály attribútuma), :sender->(a Person attribútuma), :mail->(a következők egyike: %3$s), %4$s.',
 
 	'Menu:MailInboxes' => 'Bejövő e-mail postaládák',

@@ -324,6 +324,7 @@ Dict::Add('NO NO', 'Norwegian', 'Norsk', array(
 
 	// Validation messages
 	'MailInbox:Error:NotifyErrorsToMustTargetContact' => 'Spørringen som velger %1$s må peke på klassen \'Contact\' (eller en underklasse som \'Person\' eller \'Team\'), ikke \'%2$s\'.',
+	'MailInbox:Error:NotifyErrorsToInvalidOQL' => 'Spørringen for å velge %1$s er ugyldig: %2$s',
 	'Class:TriggerOnMailUpdate/Error:InvalidFilterArgument' => '%1$s: spørringsargumentet \':%2$s\' støttes ikke. Tilgjengelig: :this->(attributt i målklassen), :sender->(attributt i Person), :mail->(ett av: %3$s), %4$s.',
 
 	'Menu:MailInboxes' => 'Innkommende e-postbokser',

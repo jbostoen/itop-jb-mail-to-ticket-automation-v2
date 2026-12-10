@@ -323,6 +323,7 @@ Dict::Add('ES CR', 'Spanish', 'Español, Castellano', array(
 
 	// Mensajes de validación
 	'MailInbox:Error:NotifyErrorsToMustTargetContact' => 'La consulta para seleccionar %1$s debe apuntar a la clase \'Contact\' (o una subclase como \'Person\' o \'Team\'), no a \'%2$s\'.',
+	'MailInbox:Error:NotifyErrorsToInvalidOQL' => 'La consulta para seleccionar %1$s no es válida: %2$s',
 	'Class:TriggerOnMailUpdate/Error:InvalidFilterArgument' => '%1$s: argumento de consulta no admitido \':%2$s\'. Disponibles: :this->(atributo de la clase destino), :sender->(atributo de Person), :mail->(uno de: %3$s), %4$s.',
 
 	'Menu:MailInboxes' => 'Buzones de correo entrante',

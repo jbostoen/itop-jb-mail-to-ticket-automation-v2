@@ -998,6 +998,9 @@ abstract class ProcessingHelper {
 
 				$oInbox->Trace('HandleError: Invalid OQL in notify_errors_to (%1$s): %2$s', $sNotifyErrorsToOQL, $e->getMessage());
 
+				// - Also logged as an error: the trace is only visible when looking at the mailbox itself, and nobody is notified without recipients.
+				static::Error('HandleError: Invalid OQL in notify_errors_to of mailbox "%1$s" (%2$s): %3$s', $oInbox->GetName(), $sNotifyErrorsToOQL, $e->getMessage());
+
 			}
 
 		}

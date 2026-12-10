@@ -169,7 +169,9 @@ abstract class EventListener {
 		}
 		catch(Exception $e) {
 
-			// Malformed OQL is already reported by AttributeOQL's own value check; nothing to add here.
+			// - The core OQL attribute does not check its value: report malformed OQL here.
+			$sFieldLabel = MetaModel::GetLabel(get_class($oMailInbox), 'notify_errors_to');
+			$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:NotifyErrorsToInvalidOQL', lcfirst($sFieldLabel), $e->getMessage()));
 			return;
 
 		}
