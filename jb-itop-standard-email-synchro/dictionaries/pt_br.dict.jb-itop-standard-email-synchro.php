@@ -58,7 +58,7 @@ Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Atributo de descrição',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Código do atributo da classe de destino que deve receber a descrição inicial do ticket. Por defeito: "description" se deixado vazio.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Atributo do diário (case log)',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Código do atributo da classe de destino (diário) que deve receber as novas entradas ao criar e/ou atualizar o ticket. Por defeito: "public_log" se deixado vazio ou inválido.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Código do atributo da classe de destino (diário) que deve receber as novas entradas ao criar e/ou atualizar o ticket.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Adicionar entrada no log do caso ao criar',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Indica se, além da descrição, uma entrada inicial no log do caso (consulte "Atributo do log do caso") também deve ser adicionada quando o ticket for criado.',
 
@@ -276,6 +276,8 @@ Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
 	// Mensagens de validação
 	'MailInbox:Error:TargetFolderRequired' => 'A pasta de destino deve ser especificada para uma caixa de correio ativa.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'O código do atributo do diário deve ser um atributo válido da classe de destino \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'O atributo do diário "%1$s" não é um atributo da classe de destino "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'O atributo "%1$s" da classe de destino "%2$s" não é um atributo do tipo diário.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'O código do atributo de descrição ou o código do atributo do diário deve ser um atributo válido da classe de destino \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'O atributo de descrição \'%1$s\' da classe de destino \'%2$s\' não tem um tamanho máximo e não pode ser usado para armazenar a descrição inicial do ticket.',
 

@@ -58,7 +58,7 @@ Dict::Add('EN GB', 'British English', 'British English', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Description attribute',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Attribute code of the target class that should receive the initial ticket description. Defaults to "description" when left empty.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Case log attribute',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attribute code of the target class (case log) that should receive new entries when the ticket is created and/or updated. Defaults to "public_log" when left empty or invalid.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attribute code of the target class (case log) that should receive new entries when the ticket is created and/or updated.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Add case log entry upon creation',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Whether an initial case log entry (see "Case log attribute") should also be added when the ticket is created, in addition to the description.',
 
@@ -277,6 +277,8 @@ Dict::Add('EN GB', 'British English', 'British English', array(
 	// Validation messages
 	'MailInbox:Error:TargetFolderRequired' => 'The target folder must be specified for an active mailbox.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'The case log attribute code must be a valid attribute of the target class \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'The case log attribute "%1$s" is not an attribute of the target class "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'The attribute "%1$s" of the target class "%2$s" is not a case log attribute.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Either the description attribute code or the case log attribute code must be a valid attribute of the target class \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'The description attribute \'%1$s\' of the target class \'%2$s\' does not have a maximum size, and can not be used to store the initial ticket description.',
 

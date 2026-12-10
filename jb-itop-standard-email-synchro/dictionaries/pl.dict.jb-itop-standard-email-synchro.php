@@ -58,7 +58,7 @@ Dict::Add('PL PL', 'Polish', 'Polski', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Atrybut opisu',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Kod atrybutu klasy docelowej, który ma otrzymać początkowy opis zgłoszenia. Jeśli pozostanie pusty, używany jest „description”.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Atrybut dziennika zdarzeń',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Kod atrybutu klasy docelowej (dziennik zdarzeń), który ma otrzymywać nowe wpisy podczas tworzenia i/lub aktualizacji zgłoszenia. Jeśli pozostanie pusty lub będzie nieprawidłowy, używany jest „public_log”.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Kod atrybutu klasy docelowej (dziennik zdarzeń), który ma otrzymywać nowe wpisy podczas tworzenia i/lub aktualizacji zgłoszenia.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Dodaj wpis w dzienniku zdarzeń przy tworzeniu',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Określa, czy przy tworzeniu zgłoszenia ma zostać dodany również początkowy wpis w dzienniku zdarzeń (zobacz „Atrybut dziennika zdarzeń”), oprócz opisu.',
 
@@ -277,6 +277,8 @@ Dict::Add('PL PL', 'Polish', 'Polski', array(
 	// Validation messages
 	'MailInbox:Error:TargetFolderRequired' => 'Dla aktywnej skrzynki pocztowej należy podać folder docelowy.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Kod atrybutu dziennika zdarzeń musi być prawidłowym atrybutem klasy docelowej \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'Atrybut dziennika "%1$s" nie jest atrybutem klasy docelowej "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'Atrybut "%1$s" klasy docelowej "%2$s" nie jest atrybutem typu dziennik.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Kod atrybutu opisu lub kod atrybutu dziennika zdarzeń musi być prawidłowym atrybutem klasy docelowej \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Atrybut opisu \'%1$s\' klasy docelowej \'%2$s\' nie ma maksymalnego rozmiaru i nie może służyć do przechowywania początkowego opisu zgłoszenia.',
 

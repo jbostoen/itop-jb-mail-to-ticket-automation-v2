@@ -58,7 +58,7 @@ Dict::Add('FR FR', 'French', 'Français', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Attribut de description',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Code de l\'attribut de la classe cible qui doit recevoir la description initiale du ticket. Par défaut : "description" si laissé vide.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Attribut du journal (case log)',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Code de l\'attribut de la classe cible (journal des échanges) qui doit recevoir les nouvelles entrées lors de la création et/ou de la mise à jour du ticket. Par défaut : "public_log" si laissé vide ou invalide.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Code de l\'attribut de la classe cible (journal des échanges) qui doit recevoir les nouvelles entrées lors de la création et/ou de la mise à jour du ticket.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Ajouter une entrée au journal lors de la création',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Indique si une entrée initiale du journal (voir "Attribut du journal (case log)") doit également être ajoutée lors de la création du ticket, en plus de la description.',
 
@@ -274,6 +274,8 @@ Dict::Add('FR FR', 'French', 'Français', array(
 	// Messages de validation
 	'MailInbox:Error:TargetFolderRequired' => 'Le dossier cible doit être renseigné pour une boîte mail active.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Le code de l\'attribut du journal des échanges (case log) doit être un attribut valide de la classe cible \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'L\'attribut du journal "%1$s" n\'est pas un attribut de la classe cible "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'L\'attribut "%1$s" de la classe cible "%2$s" n\'est pas un attribut de type journal.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Le code de l\'attribut de la description ou celui du journal des échanges (case log) doit être un attribut valide de la classe cible \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'L\'attribut de description \'%1$s\' de la classe cible \'%2$s\' n\'a pas de taille maximale et ne peut pas être utilisé pour stocker la description initiale du ticket.',
 

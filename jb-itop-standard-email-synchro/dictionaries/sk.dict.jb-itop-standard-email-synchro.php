@@ -58,7 +58,7 @@ Dict::Add('SK SK', 'Slovak', 'Slovenčina', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Atribút popisu',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Kód atribútu cieľovej triedy, ktorý má dostať počiatočný popis tiketu. Ak zostane prázdny, použije sa „description“.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Atribút záznamu prípadu',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Kód atribútu cieľovej triedy (záznam prípadu), ktorý má dostávať nové záznamy pri vytvorení a/alebo aktualizácii tiketu. Ak zostane prázdny alebo neplatný, použije sa „public_log“.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Kód atribútu cieľovej triedy (záznam prípadu), ktorý má dostávať nové záznamy pri vytvorení a/alebo aktualizácii tiketu.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Pridať záznam prípadu pri vytvorení',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Určuje, či sa pri vytvorení tiketu má popri popise pridať aj počiatočný záznam prípadu (pozri „Atribút záznamu prípadu“).',
 
@@ -277,6 +277,8 @@ Dict::Add('SK SK', 'Slovak', 'Slovenčina', array(
 	// Validation messages
 	'MailInbox:Error:TargetFolderRequired' => 'Pre aktívnu poštovú schránku sa musí zadať cieľový priečinok.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Kód atribútu záznamu prípadu musí byť platný atribút cieľovej triedy \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'Atribút záznamu "%1$s" nie je atribút cieľovej triedy "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'Atribút "%1$s" cieľovej triedy "%2$s" nie je atribút typu záznam.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Kód atribútu popisu alebo kód atribútu záznamu prípadu musí byť platný atribút cieľovej triedy \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Atribút popisu \'%1$s\' cieľovej triedy \'%2$s\' nemá maximálnu veľkosť a nemožno ho použiť na uloženie počiatočného popisu tiketu.',
 

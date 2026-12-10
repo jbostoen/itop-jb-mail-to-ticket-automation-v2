@@ -58,7 +58,7 @@ Dict::Add('TR TR', 'Turkish', 'Türkçe', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Açıklama özniteliği',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Hedef sınıfın, ilk talep açıklamasını alacak öznitelik kodu. Boş bırakılırsa varsayılan olarak "description" kullanılır.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Vaka günlüğü özniteliği',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Talep oluşturulduğunda ve/veya güncellendiğinde yeni girdileri alacak hedef sınıfın (vaka günlüğü) öznitelik kodu. Boş veya geçersizse varsayılan olarak "public_log" kullanılır.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Talep oluşturulduğunda ve/veya güncellendiğinde yeni girdileri alacak hedef sınıfın (vaka günlüğü) öznitelik kodu.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Oluşturma sırasında vaka günlüğü girdisi ekle',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Talep oluşturulduğunda, açıklamaya ek olarak bir ilk vaka günlüğü girdisinin de ("Vaka günlüğü özniteliği" bölümüne bakın) eklenip eklenmeyeceği.',
 
@@ -277,6 +277,8 @@ Dict::Add('TR TR', 'Turkish', 'Türkçe', array(
 	// Validation messages
 	'MailInbox:Error:TargetFolderRequired' => 'Etkin bir posta kutusu için hedef klasör belirtilmelidir.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Vaka günlüğü öznitelik kodu, \'%1$s\' hedef sınıfının geçerli bir özniteliği olmalıdır.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => '"%1$s" günlük özniteliği, "%2$s" hedef sınıfının bir özniteliği değil.',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => '"%2$s" hedef sınıfının "%1$s" özniteliği bir günlük özniteliği değil.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Açıklama öznitelik kodu veya vaka günlüğü öznitelik kodu, \'%1$s\' hedef sınıfının geçerli bir özniteliği olmalıdır.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => '\'%2$s\' hedef sınıfının \'%1$s\' açıklama özniteliğinin maksimum boyutu yoktur ve ilk talep açıklamasını saklamak için kullanılamaz.',
 

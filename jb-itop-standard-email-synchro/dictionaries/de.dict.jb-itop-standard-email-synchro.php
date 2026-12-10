@@ -58,7 +58,7 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Beschreibungsattribut',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Attributcode der Zielklasse, der die anfängliche Ticketbeschreibung erhalten soll. Standard: "description", wenn leer gelassen.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Attribut des Journals (Case Log)',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributcode der Zielklasse (Journal), der neue Einträge erhalten soll, wenn das Ticket erstellt und/oder aktualisiert wird. Standard: "public_log", wenn leer oder ungültig.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributcode der Zielklasse (Journal), der neue Einträge erhalten soll, wenn das Ticket erstellt und/oder aktualisiert wird.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Fallprotokolleintrag beim Erstellen hinzufügen',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Gibt an, ob beim Erstellen des Tickets zusätzlich zur Beschreibung auch ein erster Fallprotokolleintrag (siehe „Fallprotokoll-Attribut“) hinzugefügt werden soll.',
 
@@ -276,6 +276,8 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
 	// Validierungsmeldungen
 	'MailInbox:Error:TargetFolderRequired' => 'Für ein aktives Postfach muss der Zielordner angegeben werden.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Der Attributcode des Journals muss ein gültiges Attribut der Zielklasse \'%1$s\' sein.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'Das Journalattribut "%1$s" ist kein Attribut der Zielklasse "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'Das Attribut "%1$s" der Zielklasse "%2$s" ist kein Journalattribut.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Entweder der Attributcode der Beschreibung oder der Attributcode des Journals muss ein gültiges Attribut der Zielklasse \'%1$s\' sein.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Das Beschreibungsattribut \'%1$s\' der Zielklasse \'%2$s\' hat keine maximale Größe und kann nicht zur Speicherung der anfänglichen Ticketbeschreibung verwendet werden.',
 

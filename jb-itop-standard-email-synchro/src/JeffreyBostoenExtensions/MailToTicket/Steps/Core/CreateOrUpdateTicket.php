@@ -487,6 +487,14 @@ abstract class CreateOrUpdateTicket extends Base {
 			// Determine which field to update
 			$sAttCode = static::GetCaseLogAttCode(get_class($oTicket));
 
+			if(!MetaModel::IsValidAttCode(get_class($oTicket), $sAttCode)) {
+
+				$sErrorMessage = "... Invalid 'attcode_caselog' configured: ".get_class($oTicket)." has no '{$sAttCode}' attribute. Cannot update such an object.";
+				static::Trace($sErrorMessage);
+				throw new Exception($sErrorMessage);
+
+			}
+
 			$oCaseLog = $oTicket->Get($sAttCode);
 			$oAttributeValue = new ormCustomCaseLog();
 			$oAttributeValue->AddLogEntriesFromCaseLog($oCaseLog);
@@ -962,22 +970,17 @@ abstract class CreateOrUpdateTicket extends Base {
 	
 	/**
 	 * Returns the case log attribute code (e.g. 'public_log') that should be updated for a given Ticket class,
-	 * based on the mailbox's 'attcode_caselog' setting.
+	 * as configured in the mailbox's 'attcode_caselog' setting.
 	 *
 	 * @param String $sTargetClass Ticket (sub)class
 	 *
-	 * @return String Attribute code
+	 * @return String Attribute code. Not validated: see IsValidCaseLogAttCode().
 	 */
 	public static function GetCaseLogAttCode(string $sTargetClass) : string {
 
 		$oMailBox = ProcessingHelper::GetMailBox();
-		$sAttCode = trim($oMailBox->Get('attcode_caselog'));
 
-		if($sAttCode === '' || MetaModel::IsValidAttCode($sTargetClass, $sAttCode) == false) {
-			$sAttCode = 'public_log';
-		}
-
-		return $sAttCode;
+		return trim((string)$oMailBox->Get('attcode_caselog'));
 
 	}
 

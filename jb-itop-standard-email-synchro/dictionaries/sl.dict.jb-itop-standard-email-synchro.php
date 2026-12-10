@@ -58,7 +58,7 @@ Dict::Add('SL SI', 'Slovenian', 'Slovenščina', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Atribut opisa',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Koda atributa ciljnega razreda, ki naj prejme začetni opis zahtevka. Če je prazna, se uporabi „description“.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Atribut dnevnika primera',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Koda atributa ciljnega razreda (dnevnik primera), ki naj prejema nove vnose ob ustvarjanju in/ali posodabljanju zahtevka. Če je prazna ali neveljavna, se uporabi „public_log“.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Koda atributa ciljnega razreda (dnevnik primera), ki naj prejema nove vnose ob ustvarjanju in/ali posodabljanju zahtevka.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Dodaj vnos v dnevnik primera ob ustvarjanju',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Določa, ali naj se ob ustvarjanju zahtevka poleg opisa doda tudi začetni vnos v dnevnik primera (glejte „Atribut dnevnika primera“).',
 
@@ -277,6 +277,8 @@ Dict::Add('SL SI', 'Slovenian', 'Slovenščina', array(
 	// Validation messages
 	'MailInbox:Error:TargetFolderRequired' => 'Za aktiven poštni predal je treba določiti ciljno mapo.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Koda atributa dnevnika primera mora biti veljaven atribut ciljnega razreda \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'Atribut dnevnika "%1$s" ni atribut ciljnega razreda "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'Atribut "%1$s" ciljnega razreda "%2$s" ni atribut vrste dnevnik.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Koda atributa opisa ali koda atributa dnevnika primera mora biti veljaven atribut ciljnega razreda \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Atribut opisa \'%1$s\' ciljnega razreda \'%2$s\' nima največje velikosti in ga ni mogoče uporabiti za shranjevanje začetnega opisa zahtevka.',
 

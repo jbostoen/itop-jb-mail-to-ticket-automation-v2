@@ -58,7 +58,7 @@ Dict::Add('DA DA', 'Danish', 'Dansk', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Beskrivelsesattribut',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Attributkoden for målklassen, der skal modtage sagens oprindelige beskrivelse. Standard: "description", hvis tomt.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Sagsloggens attribut',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributkoden for målklassen (sagslog), der skal modtage nye posteringer, når sagen oprettes og/eller opdateres. Standard: "public_log", hvis tomt eller ugyldigt.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributkoden for målklassen (sagslog), der skal modtage nye posteringer, når sagen oprettes og/eller opdateres.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Tilføj sagslogindgang ved oprettelse',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Om der også skal tilføjes en indledende indgang i sagsloggen (se "Sagslogattribut"), når sagen oprettes, ud over beskrivelsen.',
 
@@ -276,6 +276,8 @@ Dict::Add('DA DA', 'Danish', 'Dansk', array(
 	// Valideringsbeskeder
 	'MailInbox:Error:TargetFolderRequired' => 'Målmappen skal angives for en aktiv mailboks.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Sagsloggens attributkode skal være en gyldig attribut for målklassen \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'Logattributten "%1$s" er ikke en attribut i målklassen "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'Attributten "%1$s" i målklassen "%2$s" er ikke en logattribut.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Enten beskrivelsesattributkoden eller sagsloggens attributkode skal være en gyldig attribut for målklassen \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Beskrivelsesattributten \'%1$s\' for målklassen \'%2$s\' har ikke en maksimal størrelse og kan ikke bruges til at gemme sagens oprindelige beskrivelse.',
 

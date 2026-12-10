@@ -58,7 +58,7 @@ Dict::Add('CS CZ', 'Czech', 'Čeština', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Atribut popisu',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Kód atributu cílové třídy, který má obdržet počáteční popis tiketu. Výchozí hodnota: "description", pokud je ponecháno prázdné.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Atribut deníku (case log)',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Kód atributu cílové třídy (deník), který má obdržet nové položky při vytvoření a/nebo aktualizaci tiketu. Výchozí hodnota: "public_log", pokud je ponecháno prázdné nebo neplatné.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Kód atributu cílové třídy (deník), který má obdržet nové položky při vytvoření a/nebo aktualizaci tiketu.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Přidat záznam do protokolu případu při vytvoření',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Určuje, zda se při vytvoření tiketu má kromě popisu přidat také počáteční záznam do protokolu případu (viz „Atribut protokolu případu“).',
 
@@ -276,6 +276,8 @@ Dict::Add('CS CZ', 'Czech', 'Čeština', array(
 	// Ověřovací zprávy
 	'MailInbox:Error:TargetFolderRequired' => 'Pro aktivní schránku musí být zadána cílová složka.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Kód atributu deníku musí být platným atributem cílové třídy \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'Atribut deníku "%1$s" není atribut cílové třídy "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'Atribut "%1$s" cílové třídy "%2$s" není atribut typu deník.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Buď kód atributu popisu, nebo kód atributu deníku musí být platným atributem cílové třídy \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Atribut popisu \'%1$s\' cílové třídy \'%2$s\' nemá maximální velikost a nelze jej použít k uložení počátečního popisu tiketu.',
 

@@ -58,7 +58,7 @@ Dict::Add('SV SV', 'Swedish', 'Svenska', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Beskrivningsattribut',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Attributkoden för målklassen som ska ta emot ärendets ursprungliga beskrivning. Standard: "description" om tomt.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Ärendeloggens attribut',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributkoden för målklassen (ärendelogg) som ska ta emot nya poster när ärendet skapas och/eller uppdateras. Standard: "public_log" om tomt eller ogiltigt.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributkoden för målklassen (ärendelogg) som ska ta emot nya poster när ärendet skapas och/eller uppdateras.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Lägg till ärendeloggpost vid skapande',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Om en första post i ärendeloggen (se "Ärendeloggattribut") också ska läggas till när ärendet skapas, utöver beskrivningen.',
 
@@ -276,6 +276,8 @@ Dict::Add('SV SV', 'Swedish', 'Svenska', array(
 	// Valideringsmeddelanden
 	'MailInbox:Error:TargetFolderRequired' => 'Målmappen måste anges för en aktiv brevlåda.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Ärendeloggens attributkod måste vara ett giltigt attribut för målklassen \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'Loggattributet "%1$s" är inte ett attribut i målklassen "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'Attributet "%1$s" i målklassen "%2$s" är inte ett loggattribut.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Antingen beskrivningsattributkoden eller ärendeloggens attributkod måste vara ett giltigt attribut för målklassen \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Beskrivningsattributet \'%1$s\' för målklassen \'%2$s\' har ingen maximal storlek och kan inte användas för att lagra ärendets ursprungliga beskrivning.',
 

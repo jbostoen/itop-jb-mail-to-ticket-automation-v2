@@ -58,7 +58,7 @@ Dict::Add('NO NO', 'Norwegian', 'Norsk', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Beskrivelsesattributt',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Attributtkode for målklassen som skal motta den innledende saksbeskrivelsen. Standard er «description» hvis feltet er tomt.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Saksloggattributt',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributtkode for målklassen (sakslogg) som skal motta nye oppføringer når saken opprettes og/eller oppdateres. Standard er «public_log» hvis feltet er tomt eller ugyldig.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attributtkode for målklassen (sakslogg) som skal motta nye oppføringer når saken opprettes og/eller oppdateres.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Legg til saksloggoppføring ved opprettelse',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Om en innledende saksloggoppføring (se «Saksloggattributt») også skal legges til når saken opprettes, i tillegg til beskrivelsen.',
 
@@ -277,6 +277,8 @@ Dict::Add('NO NO', 'Norwegian', 'Norsk', array(
 	// Validation messages
 	'MailInbox:Error:TargetFolderRequired' => 'Målmappen må angis for en aktiv postboks.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Saksloggens attributtkode må være et gyldig attributt for målklassen \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'Loggattributtet "%1$s" er ikke et attributt i målklassen "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'Attributtet "%1$s" i målklassen "%2$s" er ikke et loggattributt.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Enten beskrivelsens attributtkode eller saksloggens attributtkode må være et gyldig attributt for målklassen \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Beskrivelsesattributtet \'%1$s\' i målklassen \'%2$s\' har ingen maksimal størrelse og kan ikke brukes til å lagre den innledende saksbeskrivelsen.',
 

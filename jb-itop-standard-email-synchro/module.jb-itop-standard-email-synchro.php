@@ -5,7 +5,7 @@
 
 SetupWebPage::AddModule(
 	__FILE__, // Path to the current file, all other file names are relative to the directory containing this file
-	'jb-itop-standard-email-synchro/3.2.261127',
+	'jb-itop-standard-email-synchro/3.2.261210',
 	array(
 		// Identification
 		//
@@ -277,6 +277,47 @@ if (!class_exists('StandardEmailSynchroInstaller')) {
 		}
 
 		/**
+		 * Sets the case log attribute of mailboxes to 'public_log' when it is empty or not valid for the target class.
+		 * Before, this fallback was applied while processing e-mails. Now, the setting is explicit.
+		 *
+		 * @param string $sPreviousVersion Previous version number of the module (empty string in case of first install).
+		 *
+		 * @return void
+		 */
+		protected static function MigrateCaseLogAttCode(string $sPreviousVersion) : void {
+
+			if($sPreviousVersion === '' || version_compare($sPreviousVersion, '3.2.261210', '>=')) {
+				return;
+			}
+
+			SetupLog::Info('Feature: Ticket Creation from E-mails: Setting the case log attribute of mailboxes without a valid one to "public_log".');
+
+			$oSet = new DBObjectSet(DBObjectSearch::FromOQL_AllData('SELECT MailInboxStandard'));
+
+			while($oMailBox = $oSet->Fetch()) {
+
+				$sAttCode = trim((string)$oMailBox->Get('attcode_caselog'));
+
+				if($sAttCode !== '' && MetaModel::IsValidAttCode($oMailBox->Get('target_class'), $sAttCode)) {
+					continue;
+				}
+
+				try {
+
+					$oMailBox->Set('attcode_caselog', 'public_log');
+					$oMailBox->DBUpdate();
+					SetupLog::Info('Feature: Ticket Creation from E-mails: Case log attribute of mailbox #'.$oMailBox->GetKey()." changed from '{$sAttCode}' to 'public_log'.");
+
+				}
+				catch(Throwable $e) {
+					SetupLog::Error('Feature: Ticket Creation from E-mails: Unable to set the case log attribute of mailbox #'.$oMailBox->GetKey().': '.$e->getMessage());
+				}
+
+			}
+
+		}
+
+		/**
 		 * Handler called before creating or upgrading the database schema
 		 * @param $oConfiguration Config The new configuration of the application
 		 * @param $sPreviousVersion string Previous version number of the module (empty string in case of first install)
@@ -349,6 +390,9 @@ if (!class_exists('StandardEmailSynchroInstaller')) {
 
 			// - Create the triggers and actions that replace the bounce settings.
 				static::MigrateStagedBounceSettings($oConfiguration);
+
+			// - The case log attribute is no longer resolved at runtime.
+			static::MigrateCaseLogAttCode($sPreviousVersion);
 
 			if($sPreviousVersion == '' || version_compare($sPreviousVersion, '3.2.260711', '>')) {
 

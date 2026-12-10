@@ -58,7 +58,7 @@ Dict::Add('ES CR', 'Spanish', 'Español, Castellano', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Atributo de descripción',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Código del atributo de la clase destino que debe recibir la descripción inicial del ticket. Por defecto: "description" si se deja vacío.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Atributo del diario (case log)',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Código del atributo de la clase destino (diario) que debe recibir las nuevas entradas al crear y/o actualizar el ticket. Por defecto: "public_log" si se deja vacío o no es válido.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Código del atributo de la clase destino (diario) que debe recibir las nuevas entradas al crear y/o actualizar el ticket.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Agregar entrada al registro del caso al crear',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Indica si también se debe agregar una entrada inicial al registro del caso (véase «Atributo del registro del caso») al crear el ticket, además de la descripción.',
 
@@ -276,6 +276,8 @@ Dict::Add('ES CR', 'Spanish', 'Español, Castellano', array(
 	// Mensajes de validación
 	'MailInbox:Error:TargetFolderRequired' => 'Debe especificarse la carpeta de destino para un buzón activo.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'El código del atributo del diario debe ser un atributo válido de la clase destino \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'El atributo del diario "%1$s" no es un atributo de la clase de destino "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'El atributo "%1$s" de la clase de destino "%2$s" no es un atributo de tipo diario.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'El código del atributo de descripción o el código del atributo del diario debe ser un atributo válido de la clase destino \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'El atributo de descripción \'%1$s\' de la clase destino \'%2$s\' no tiene un tamaño máximo y no se puede usar para almacenar la descripción inicial del ticket.',
 

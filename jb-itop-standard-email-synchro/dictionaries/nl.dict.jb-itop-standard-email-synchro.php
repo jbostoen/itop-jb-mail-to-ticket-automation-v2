@@ -58,7 +58,7 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Omschrijvingsattribuut',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'Attribuutcode van de doelklasse die de initiële ticketomschrijving moet ontvangen. Standaard: "description" indien leeg.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Attribuut van het logboek (case log)',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attribuutcode van de doelklasse (logboek) die nieuwe vermeldingen moet ontvangen bij het aanmaken en/of bijwerken van het ticket. Standaard: "public_log" indien leeg of ongeldig.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'Attribuutcode van de doelklasse (logboek) die nieuwe vermeldingen moet ontvangen bij het aanmaken en/of bijwerken van het ticket.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Logboekvermelding toevoegen bij aanmaken',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Of bij het aanmaken van het ticket naast de beschrijving ook een eerste logboekvermelding (zie "Logboekattribuut") moet worden toegevoegd.',
 
@@ -276,6 +276,8 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	// Validatieberichten
 	'MailInbox:Error:TargetFolderRequired' => 'De doelmap moet worden opgegeven voor een actieve mailbox.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'De attribuutcode van het logboek moet een geldig attribuut zijn van de doelklasse \'%1$s\'.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'Het logboekattribuut "%1$s" is geen attribuut van de doelklasse "%2$s".',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'Het attribuut "%1$s" van de doelklasse "%2$s" is geen logboekattribuut.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'Ofwel de attribuutcode van de omschrijving, ofwel die van het logboek moet een geldig attribuut zijn van de doelklasse \'%1$s\'.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'Het omschrijvingsattribuut \'%1$s\' van de doelklasse \'%2$s\' heeft geen maximale grootte en kan niet worden gebruikt om de initiële ticketomschrijving op te slaan.',
 

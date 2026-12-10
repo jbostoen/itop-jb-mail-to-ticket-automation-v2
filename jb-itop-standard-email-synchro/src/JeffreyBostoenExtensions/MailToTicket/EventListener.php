@@ -20,6 +20,8 @@ use Combodo\iTop\Service\Events\EventService;
 use const EVENT_DB_CHECK_TO_WRITE;
 
 // iTop classes.
+use AttributeCaseLog;
+use AttributeYesNo;
 use MailInboxStandard;
 use TriggerOnMailUpdate;
 
@@ -118,21 +120,28 @@ abstract class EventListener {
 
 		}
 
-		if($sBehavior === 'both' || $sBehavior === 'update_only') {
+		// - The case log attribute is explicit: there is no fallback. It is required when a case log is written to.
+		$bCaseLogRequired = ($sBehavior !== 'create_only' || $oMailInbox->Get('caselog_entry_on_create') === AttributeYesNo::DEFAULT_TRUE_VALUE);
 
-			// - An empty or invalid attcode_caselog falls back to 'public_log' at runtime (see GetCaseLogAttCode()),
-			//   so this is only an actual problem when the target class has no 'public_log' attribute either.
-			$bValidCaseLog = ($sAttCodeCaseLog !== '' && MetaModel::IsValidAttCode($sTargetClass, $sAttCodeCaseLog));
-			$bValidFallbackCaseLog = MetaModel::IsValidAttCode($sTargetClass, 'public_log');
+		if($sAttCodeCaseLog === '') {
 
-			if(!$bValidCaseLog && !$bValidFallbackCaseLog) {
-
+			if($bCaseLogRequired) {
 				$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:CaseLogAttCodeRequired', $sTargetClass));
-
 			}
 
 		}
-		elseif($sBehavior === 'create_only') {
+		elseif(!MetaModel::IsValidAttCode($sTargetClass, $sAttCodeCaseLog)) {
+
+			$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:CaseLogAttCodeInvalid', $sAttCodeCaseLog, $sTargetClass));
+
+		}
+		elseif(!(MetaModel::GetAttributeDef($sTargetClass, $sAttCodeCaseLog) instanceof AttributeCaseLog)) {
+
+			$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:CaseLogAttCodeMustBeCaseLog', $sAttCodeCaseLog, $sTargetClass));
+
+		}
+
+		if($sBehavior === 'create_only') {
 
 			$bValidDescription = ($sAttCodeDescription !== '' && MetaModel::IsValidAttCode($sTargetClass, $sAttCodeDescription));
 			$bValidCaseLog = ($sAttCodeCaseLog !== '' && MetaModel::IsValidAttCode($sTargetClass, $sAttCodeCaseLog));

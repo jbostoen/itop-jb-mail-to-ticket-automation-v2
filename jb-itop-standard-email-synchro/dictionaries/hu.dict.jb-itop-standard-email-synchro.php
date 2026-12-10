@@ -58,7 +58,7 @@ Dict::Add('HU HU', 'Hungarian', 'Magyar', array(
 	'Class:MailInboxStandard/Attribute:attcode_description' => 'Leírás attribútum',
 	'Class:MailInboxStandard/Attribute:attcode_description+' => 'A célosztály azon attribútumának kódja, amely a jegy kezdeti leírását kapja. Üresen hagyva az alapértelmezett érték a „description”.',
 	'Class:MailInboxStandard/Attribute:attcode_caselog' => 'Esetnapló attribútum',
-	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'A célosztály azon attribútumának kódja (esetnapló), amely az új bejegyzéseket kapja a jegy létrehozásakor és/vagy frissítésekor. Üresen hagyva vagy érvénytelen érték esetén az alapértelmezett a „public_log”.',
+	'Class:MailInboxStandard/Attribute:attcode_caselog+' => 'A célosztály azon attribútumának kódja (esetnapló), amely az új bejegyzéseket kapja a jegy létrehozásakor és/vagy frissítésekor.',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create' => 'Esetnapló-bejegyzés hozzáadása létrehozáskor',
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Hozzáadjon-e a jegy létrehozásakor a leíráson kívül egy kezdeti esetnapló-bejegyzést is (lásd: „Esetnapló attribútum”).',
 
@@ -277,6 +277,8 @@ Dict::Add('HU HU', 'Hungarian', 'Magyar', array(
 	// Validation messages
 	'MailInbox:Error:TargetFolderRequired' => 'Aktív postaládához meg kell adni a célmappát.',
 	'MailInbox:Error:CaseLogAttCodeRequired' => 'Az esetnapló attribútumkódja a(z) \'%1$s\' célosztály érvényes attribútuma kell, hogy legyen.',
+	'MailInbox:Error:CaseLogAttCodeInvalid' => 'A(z) "%1$s" napló attribútum nem attribútuma a(z) "%2$s" célosztálynak.',
+	'MailInbox:Error:CaseLogAttCodeMustBeCaseLog' => 'A(z) "%2$s" célosztály "%1$s" attribútuma nem napló típusú attribútum.',
 	'MailInbox:Error:DescriptionOrCaseLogAttCodeRequired' => 'A leírás attribútumkódjának vagy az esetnapló attribútumkódjának a(z) \'%1$s\' célosztály érvényes attribútuma kell, hogy legyen.',
 	'MailInbox:Error:DescriptionAttCodeMustHaveMaxSize' => 'A(z) \'%2$s\' célosztály \'%1$s\' leírás attribútumának nincs maximális mérete, ezért nem használható a jegy kezdeti leírásának tárolására.',
 
