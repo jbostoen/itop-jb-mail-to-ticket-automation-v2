@@ -63,6 +63,9 @@ Dict::Add('EN GB', 'British English', 'British English', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Whether an initial case log entry (see "Case log attribute") should also be added when the ticket is created, in addition to the description.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Default values for new ticket',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: the line "%2$s" is invalid. Use the format <attribute_code>:<value>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" is not an attribute of the class "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: the attribute "%2$s" of the class "%3$s" cannot be set (it is read-only, or not a simple value).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Default title (if subject is empty)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Pattern to match in the subject',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Title Pattern',

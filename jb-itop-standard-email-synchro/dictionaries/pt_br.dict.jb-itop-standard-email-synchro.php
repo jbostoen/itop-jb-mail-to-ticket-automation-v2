@@ -63,6 +63,9 @@ Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Indica se, além da descrição, uma entrada inicial no log do caso (consulte "Atributo do log do caso") também deve ser adicionada quando o ticket for criado.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Valores predefinidos para o novo ticket',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: a linha "%2$s" é inválida. Use o formato <código_do_atributo>:<valor>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" não é um atributo da classe "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: o atributo "%2$s" da classe "%3$s" não pode ser definido (é somente leitura ou não é um valor simples).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Título predefinido (se o assunto estiver vazio)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Padrão a procurar no assunto',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Padrão do título',

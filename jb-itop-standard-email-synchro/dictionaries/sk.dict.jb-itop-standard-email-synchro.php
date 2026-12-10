@@ -63,6 +63,9 @@ Dict::Add('SK SK', 'Slovak', 'Slovenčina', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Určuje, či sa pri vytvorení tiketu má popri popise pridať aj počiatočný záznam prípadu (pozri „Atribút záznamu prípadu“).',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Predvolené hodnoty pre nový tiket',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: riadok "%2$s" je neplatný. Použite formát <kód_atribútu>:<hodnota>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" nie je atribút triedy "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: atribút "%2$s" triedy "%3$s" sa nedá nastaviť (je iba na čítanie alebo nejde o jednoduchú hodnotu).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Predvolený názov (ak je predmet prázdny)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Vzor, ktorý sa má hľadať v predmete',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Vzor názvu',

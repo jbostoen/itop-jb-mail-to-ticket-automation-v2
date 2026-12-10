@@ -63,6 +63,9 @@ Dict::Add('SL SI', 'Slovenian', 'Slovenščina', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Določa, ali naj se ob ustvarjanju zahtevka poleg opisa doda tudi začetni vnos v dnevnik primera (glejte „Atribut dnevnika primera“).',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Privzete vrednosti za nov zahtevek',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: vrstica "%2$s" ni veljavna. Uporabite obliko <koda_atributa>:<vrednost>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" ni atribut razreda "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: atributa "%2$s" razreda "%3$s" ni mogoče nastaviti (je samo za branje ali ni preprosta vrednost).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Privzeti naslov (če je zadeva prazna)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Vzorec za ujemanje v zadevi',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Vzorec naslova',

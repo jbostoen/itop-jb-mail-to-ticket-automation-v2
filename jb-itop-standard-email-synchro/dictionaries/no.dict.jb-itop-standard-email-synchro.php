@@ -63,6 +63,9 @@ Dict::Add('NO NO', 'Norwegian', 'Norsk', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Om en innledende saksloggoppføring (se «Saksloggattributt») også skal legges til når saken opprettes, i tillegg til beskrivelsen.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Standardverdier for ny sak',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: linjen "%2$s" er ugyldig. Bruk formatet <attributtkode>:<verdi>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" er ikke et attributt i klassen "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: attributtet "%2$s" i klassen "%3$s" kan ikke angis (det er skrivebeskyttet eller ikke en enkel verdi).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Standardtittel (hvis emnet er tomt)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Mønster som skal samsvare i emnet',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Tittelmønster',

@@ -63,6 +63,9 @@ Dict::Add('NL NL', 'Dutch', 'Nederlands', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Of bij het aanmaken van het ticket naast de beschrijving ook een eerste logboekvermelding (zie "Logboekattribuut") moet worden toegevoegd.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Standaardwaarden voor nieuw ticket',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: de regel "%2$s" is ongeldig. Gebruik het formaat <attribuutcode>:<waarde>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" is geen attribuut van de klasse "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: het attribuut "%2$s" van de klasse "%3$s" kan niet worden ingesteld (het is alleen-lezen of geen eenvoudige waarde).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Standaardtitel (indien onderwerp leeg is)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Patroon om te zoeken in het onderwerp',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Titelpatroon',

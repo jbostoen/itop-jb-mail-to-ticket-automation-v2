@@ -63,6 +63,9 @@ Dict::Add('HU HU', 'Hungarian', 'Magyar', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Hozzáadjon-e a jegy létrehozásakor a leíráson kívül egy kezdeti esetnapló-bejegyzést is (lásd: „Esetnapló attribútum”).',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Alapértelmezett értékek új jegyhez',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: a(z) "%2$s" sor érvénytelen. Használja a <attribútumkód>:<érték> formátumot.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: a(z) "%2$s" nem attribútuma a(z) "%3$s" osztálynak.',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: a(z) "%3$s" osztály "%2$s" attribútuma nem állítható be (csak olvasható, vagy nem egyszerű érték).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Alapértelmezett cím (ha a tárgy üres)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'A tárgyban egyeztetendő minta',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Címminta',

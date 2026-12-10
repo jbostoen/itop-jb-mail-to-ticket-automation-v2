@@ -63,6 +63,9 @@ Dict::Add('SV SV', 'Swedish', 'Svenska', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Om en första post i ärendeloggen (se "Ärendeloggattribut") också ska läggas till när ärendet skapas, utöver beskrivningen.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Standardvärden för nytt ärende',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: raden "%2$s" är ogiltig. Använd formatet <attributkod>:<värde>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" är inte ett attribut i klassen "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: attributet "%2$s" i klassen "%3$s" kan inte anges (det är skrivskyddat eller inte ett enkelt värde).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Standardtitel (om ämnet är tomt)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Mönster att matcha i ämnet',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Titelmönster',

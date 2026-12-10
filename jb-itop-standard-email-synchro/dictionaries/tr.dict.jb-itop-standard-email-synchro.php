@@ -63,6 +63,9 @@ Dict::Add('TR TR', 'Turkish', 'Türkçe', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Talep oluşturulduğunda, açıklamaya ek olarak bir ilk vaka günlüğü girdisinin de ("Vaka günlüğü özniteliği" bölümüne bakın) eklenip eklenmeyeceği.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Yeni talep için varsayılan değerler',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: "%2$s" satırı geçersiz. <öznitelik_kodu>:<değer> biçimini kullanın.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s", "%3$s" sınıfının bir özniteliği değil.',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: "%3$s" sınıfının "%2$s" özniteliği ayarlanamaz (salt okunurdur veya basit bir değer değildir).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Varsayılan başlık (konu boşsa)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Konuda eşleştirilecek desen',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Başlık deseni',

@@ -63,6 +63,9 @@ Dict::Add('IT IT', 'Italian', 'Italiano', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Indica se, oltre alla descrizione, alla creazione del ticket debba essere aggiunta anche una voce iniziale nel registro del caso (vedere «Attributo del registro del caso»).',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Valori predefiniti per il nuovo ticket',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: la riga "%2$s" non è valida. Utilizzare il formato <codice_attributo>:<valore>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" non è un attributo della classe "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: l\'attributo "%2$s" della classe "%3$s" non può essere impostato (è di sola lettura o non è un valore semplice).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Titolo predefinito (se l\'oggetto è vuoto)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Pattern da cercare nell\'oggetto',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Pattern del titolo',

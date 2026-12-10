@@ -61,6 +61,12 @@ abstract class EventListener {
 
 		EventService::RegisterListener(
 			EVENT_DB_CHECK_TO_WRITE,
+			[static::class, 'OnMailInboxStandardAttributeValuesCheckToWrite'],
+			'MailInboxStandard'
+		);
+
+		EventService::RegisterListener(
+			EVENT_DB_CHECK_TO_WRITE,
 			[static::class, 'OnTriggerOnMailUpdateCheckToWrite'],
 			'TriggerOnMailUpdate'
 		);
@@ -178,6 +184,72 @@ abstract class EventListener {
 
 			$sFieldLabel = MetaModel::GetLabel(get_class($oMailInbox), 'notify_errors_to');
 			$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:NotifyErrorsToMustTargetContact', lcfirst($sFieldLabel), $sTargetClass));
+
+		}
+
+	}
+
+	/**
+	 * Validates the attribute codes in the settings with values to apply (one "<attribute_code>:<value>" per line).
+	 * The values are not validated: they can contain placeholders which only resolve while an e-mail is processed.
+	 *
+	 * @param EventData $oEventData Event data. Contains the object ('object') being checked.
+	 *
+	 * @return void
+	 */
+	public static function OnMailInboxStandardAttributeValuesCheckToWrite(EventData $oEventData) : void {
+
+		/** @var MailInboxStandard $oMailInbox */
+		$oMailInbox = $oEventData->Get('object');
+
+		// - Setting => class of the object the values are applied to. Null: the target class of the mailbox.
+		$aSettings = [
+			'ticket_default_values' => null,
+			'ticket_update_values' => null,
+			'policy_unknown_caller_default_values' => 'Person',
+			'policy_other_recipients_default_values' => 'Person',
+		];
+
+		foreach($aSettings as $sAttCode => $sClass) {
+
+			$sValue = trim((string)$oMailInbox->Get($sAttCode));
+			$sClass ??= $oMailInbox->Get('target_class');
+
+			if($sValue === '' || !MetaModel::IsValidClass($sClass)) {
+				continue;
+			}
+
+			$sFieldLabel = MetaModel::GetLabel(MailInboxStandard::class, $sAttCode);
+
+			foreach(Helper::SplitByLine($sValue) as $sLine) {
+
+				if($sLine === '') {
+					continue;
+				}
+
+				$sValueAttCode = (preg_match('/^([^:]+):(.*)$/', $sLine, $aMatches) === 1) ? trim($aMatches[1]) : '';
+
+				if($sValueAttCode === '') {
+
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:ValuesInvalidLine', $sFieldLabel, $sLine));
+					continue;
+
+				}
+
+				if(!MetaModel::IsValidAttCode($sClass, $sValueAttCode)) {
+
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:ValuesUnknownAttCode', $sFieldLabel, $sValueAttCode, $sClass));
+					continue;
+
+				}
+
+				$oAttDef = MetaModel::GetAttributeDef($sClass, $sValueAttCode);
+
+				if(!$oAttDef->IsWritable() || (!$oAttDef->IsScalar() && !$oAttDef->IsExternalKey())) {
+					$oMailInbox->AddCheckIssue(Dict::Format('MailInbox:Error:ValuesNotSettable', $sFieldLabel, $sValueAttCode, $sClass));
+				}
+
+			}
 
 		}
 

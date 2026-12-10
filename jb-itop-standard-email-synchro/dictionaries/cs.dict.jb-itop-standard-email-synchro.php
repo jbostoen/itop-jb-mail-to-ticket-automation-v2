@@ -63,6 +63,9 @@ Dict::Add('CS CZ', 'Czech', 'Čeština', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Určuje, zda se při vytvoření tiketu má kromě popisu přidat také počáteční záznam do protokolu případu (viz „Atribut protokolu případu“).',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Výchozí hodnoty pro nový tiket',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: řádek "%2$s" je neplatný. Použijte formát <kód_atributu>:<hodnota>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" není atribut třídy "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: atribut "%2$s" třídy "%3$s" nelze nastavit (je jen pro čtení nebo nejde o jednoduchou hodnotu).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Výchozí název (pokud je předmět prázdný)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Vzor, který se má hledat v předmětu',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Vzor názvu',

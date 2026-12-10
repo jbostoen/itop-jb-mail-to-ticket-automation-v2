@@ -63,6 +63,9 @@ Dict::Add('FR FR', 'French', 'Français', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Indique si une entrée initiale du journal (voir "Attribut du journal (case log)") doit également être ajoutée lors de la création du ticket, en plus de la description.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Valeurs par défaut du nouveau ticket',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s : la ligne "%2$s" est invalide. Utilisez le format <code_attribut>:<valeur>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s : "%2$s" n\'est pas un attribut de la classe "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s : l\'attribut "%2$s" de la classe "%3$s" ne peut pas être défini (il est en lecture seule, ou n\'est pas une valeur simple).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Titre par défaut (en cas de sujet vide)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Expression régulière à rechercher dans l\'objet de l\'eMail',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Recherche dans l\'objet du mail (RegExp)',

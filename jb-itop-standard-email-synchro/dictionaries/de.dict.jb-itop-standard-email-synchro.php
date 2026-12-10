@@ -63,6 +63,9 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Gibt an, ob beim Erstellen des Tickets zusätzlich zur Beschreibung auch ein erster Fallprotokolleintrag (siehe „Fallprotokoll-Attribut“) hinzugefügt werden soll.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Standardwerte für neues Ticket',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: Die Zeile "%2$s" ist ungültig. Verwenden Sie das Format <attributcode>:<wert>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" ist kein Attribut der Klasse "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: Das Attribut "%2$s" der Klasse "%3$s" kann nicht gesetzt werden (es ist schreibgeschützt oder kein einfacher Wert).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Standardtitel (wenn Betreff leer ist)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Im Betreff zu suchendes Muster',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Titelmuster',

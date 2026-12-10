@@ -63,6 +63,9 @@ Dict::Add('PL PL', 'Polish', 'Polski', array(
 	'Class:MailInboxStandard/Attribute:caselog_entry_on_create+' => 'Określa, czy przy tworzeniu zgłoszenia ma zostać dodany również początkowy wpis w dzienniku zdarzeń (zobacz „Atrybut dziennika zdarzeń”), oprócz opisu.',
 
 	'Class:MailInboxStandard/Attribute:ticket_default_values' => 'Wartości domyślne dla nowego zgłoszenia',
+	'MailInbox:Error:ValuesInvalidLine' => '%1$s: wiersz "%2$s" jest nieprawidłowy. Użyj formatu <kod_atrybutu>:<wartość>.',
+	'MailInbox:Error:ValuesUnknownAttCode' => '%1$s: "%2$s" nie jest atrybutem klasy "%3$s".',
+	'MailInbox:Error:ValuesNotSettable' => '%1$s: atrybutu "%2$s" klasy "%3$s" nie można ustawić (jest tylko do odczytu lub nie jest prostą wartością).',
 	'Class:MailInboxStandard/Attribute:ticket_default_title' => 'Domyślny tytuł (jeśli temat jest pusty)',
 	'Class:MailInboxStandard/Attribute:title_pattern+' => 'Wzorzec do dopasowania w temacie',
 	'Class:MailInboxStandard/Attribute:title_pattern' => 'Wzorzec tytułu',
